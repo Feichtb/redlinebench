@@ -76,3 +76,6 @@ run_id,date,model_id,label,provider,model_version,prompt_version,benchmark_versi
 2026-11-18_03-15,2026-11-18,gpt-6.2-astra,GPT-6.2 Astra,OpenAI,gpt-6.2-astra,v3,v2,,5.51,35.0,35.0,63.6,112,28,Claude Opus 5.5,2026-11-17
 2026-11-18_03-16,2026-11-18,gpt-6.2-astra,GPT-6.2 Astra,OpenAI,gpt-6.2-astra,v3,v2,,5.52,38.5,38.5,70.0,110,28,Claude Opus 5.5,2026-11-17
 2026-11-18_03-17,2026-11-18,gpt-6.2-astra,GPT-6.2 Astra,OpenAI,gpt-6.2-astra,v3,v2,,5.46,39.5,39.5,71.8,111,28,Claude Opus 5.5,2026-11-17
+2026-12-11_19-27,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.85,42.0,42.0,76.4,312,61,Claude Opus 5.5,2026-12-11
+2026-12-11_19-28,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.79,41.0,40.0,72.7,254,47,Claude Opus 5.5,2026-12-11
+2026-12-11_19-29,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.73,40.0,40.0,72.7,275,54,Claude Opus 5.5,2026-12-11

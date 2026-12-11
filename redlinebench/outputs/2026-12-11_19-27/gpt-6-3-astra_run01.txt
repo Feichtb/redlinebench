@@ -1,0 +1,656 @@
+## Step 1 — Project Context
+
+| Item | Project information |
+|---|---|
+| Project | Bonfire House — Bid Set, dated October 20, 2021 |
+| Location | Chatham County, North Carolina; property address not assigned |
+| Code jurisdiction | Chatham County Building Inspections and Central Permitting; 2018 North Carolina Residential Code, incorporating the 2015 IRC with amendments |
+| Building type | New single-family residence, two stories, four bedrooms as stated, 3,270 SF heated area, 570 SF garage, exterior decks and lap pool |
+| Construction type | Type V-B, R-3 occupancy, wood-frame construction over a predominantly CMU crawl-space foundation |
+| Climate zone | 4A — Mixed Humid |
+| Drawing scope | 34 pages including general information, renderings, site plan, floor plans, roof plan, elevations, sections, assemblies, architectural details, deck and pool details, reflected ceiling plans, interior elevations and schedules; survey intentionally removed; separate structural, civil and MEP drawings not provided |
+| Specification scope | 11-page residential outline specification covering sitework, foundations, concrete, framing, exterior finishes, roofing, insulation, openings, interior finishes, millwork, equipment, building services, pool, utilities and coordination; not organized into formal CSI divisions |
+
+## Step 2 — Detailed Construction Document Review
+
+### A. Internal consistency across sheets
+
+A-1 | Cover sheet, A5.20 | The sheet index identifies the deck sections as A5.11, whereas the actual sheet and section references identify them as A5.20. | Certain
+
+A-2 | G0.11, A2.01, A2.02, A8.01 | The project description identifies four bedrooms, but the plans and room schedule identify only three bedrooms, with the apparent fourth room designated Office 13. | Certain
+
+A-3 | G0.11, A2.01A, A2.01B, A7.02 | The plumbing fixture count lists four lavatories, but the architectural plans show five, including two in the master bathroom. | Certain
+
+A-4 | G0.11, A2.01A, A7.02 | The plumbing fixture count lists one bathtub, but separate bathtubs are shown in Master Bathroom 07 and Bathroom 11. | Certain
+
+A-5 | A2.01A, A8.01 door schedule | Bathroom door 11-1 is tagged on the floor plan but is missing from the door schedule. | Certain
+
+A-6 | A2.01A, A8.01 door schedule | Interior door 10-1 is scheduled for the reading nook, but no corresponding tagged door or enclosed opening is shown on the enlarged plan. | Certain
+
+A-7 | A2.01A, A2.01B, A2.02, A8.01 window schedule | The window schedule lists eight Type 6 windows, but the floor plans identify only seven, comprising five in the south building and two in the upstairs guest bedroom. | High
+
+A-8 | A2.02, 1/A3.01 | The easternmost living-room elevation includes an unnumbered diamond window tag where the upper-level plan identifies a Type 5 window. | Certain
+
+A-9 | A2.01B, A2.02, 5/A7.02, A8.01 | The upstairs guest bathroom is Room 18 on the plans and schedule but is incorrectly identified as Room 19 in the interior elevation title. | Certain
+
+A-10 | A2.01B, A4.01, A8.01 room finish schedule | Powder Room 14 is tagged F-2 tile on plan but scheduled F-4 carpet, an inappropriate finish for the room's wet-use application. | Certain
+
+A-11 | A2.01B, A4.01, A8.01 | Guest Bathroom 18 shows F-2 within the shower area rather than the recessed, sloped F-3 shower floor assembly used in Master Bathroom 07. | High
+
+A-12 | A2.01A, 6–7/A7.01, A4.00, A8.01 | Entry Hall 01 is shown with WD-4 wood wall finishes on both interior elevations, while the finish schedule specifies P-1 on the east wall and WD-1 on the west wall. | Certain
+
+A-13 | A2.01A, 9/A7.01, 1/A7.10, A8.01 | Reading Nook 10 is scheduled with WD-1 walls, whereas the enlarged plan, interior elevation and section indicate WD-4 wall cladding. | Certain
+
+A-14 | A4.00, 4/A4.10, 7/A4.10, 8/A4.10 | The E-2 connector assembly identifies WD-4 interior cladding, but the entry-window and roof details use WD-1 wood veneer at adjoining surfaces without clearly defining the material transition. | High
+
+A-15 | A2.01A, A4.00, 5/A4.10 | The entry-hall corner detail is titled “Corner, Fiberboard,” although the corresponding plan corner joins E-2 and E-4 wood-clad exterior wall assemblies. | High
+
+A-16 | 2/A3.01, A4.01 | The west elevation identifies the entry connector roof as R-2, but the horizontal assembly sheet defines only R-1. | Certain
+
+A-17 | A2.03, A4.01, 7/A4.10 | The connector roof incorporates a distinct slope and overhang construction, but its relationship to the sole scheduled roof assembly is not established. | High
+
+A-18 | A2.01, A2.01A, A5.01, A8.01 | An apparent outward-swinging opening west of the master bedroom appears on the overall first-floor and deck plans but is not identified on the enlarged south floor plan or scheduled as a separate first-floor opening. | High
+
+A-19 | A2.01A, 2/A3.02, A8.01 door 03-1 | Door 03-1 is depicted with a large glazed panel in elevation but scheduled simply as a metal door without a glazing designation. | High
+
+A-20 | A8.01 door 03-1 | The door schedule assigns a stained finish to a metal exterior door without distinguishing the metal leaf finish from the stained wood frame. | High
+
+A-21 | A2.01A, 1/A7.01, A8.01 appliance schedule | The kitchen elevation includes a text callout identifying the ceiling-mounted hood as A3, while the appliance schedule assigns A3 to the oven and A5 to the hood. | Certain
+
+A-22 | A2.01A, A2.01B, A3.22, A6.01, A7.01 | The lighting schedule lists only two L7 strip-lighting fixtures despite separate L7 installations at kitchen cabinets, the island base, the reading nook and the stair handrails. | High
+
+A-23 | A5.01, 4/A5.10 | The deck plan calls for a 36-inch cable railing at the exterior stair, while the corresponding deck section identifies a 26-inch cable railing. | Certain
+
+A-24 | A5.01, A5.10 | The enlarged deck plan identifies the pool-side grade at the west end as −11′-4″, while the long deck elevation and section identify −11′-0″ without establishing whether these are distinct grade points. | Moderate
+
+A-25 | A2.00, A3.01, 1/A3.02, A3.10 | The typical crawl-space datum is identified as elevation 502′-0″ throughout most of the set but as 501′-0″ on the north elevation. | Certain
+
+A-26 | A2.01A, A3.03, A7.02, A8.01 | Bathroom 11 has a tiled bathing surround shown in the interior elevations, but the finish schedule identifies only its north wall as tiled and does not clearly establish the full extent of tile returns at the bathtub. | High
+
+A-27 | A4.00, A2.01A, 1/A7.10 | The W-4 wall assembly includes WD-4 cladding on one face, but the reading-nook details do not consistently identify the cladded face at every return and built-in condition. | Moderate
+
+A-28 | A2.01B, A8.01 | The garage-to-office opening 13-2 and garage-to-hall opening 16-1 are scheduled identically to ordinary interior doors without distinguishing their garage-separation function. | Certain
+
+A-29 | G0.01, A8.01 | The symbol and dimensioning instructions refer to door and relite types and details on A8.01, but that sheet contains schedules and a general location note rather than the referenced opening details. | Certain
+
+A-30 | A5.01 | The sheet is indexed and titled as an enlarged deck plan, but its sole drawing is captioned “Enlarged Plan, Site Plan,” creating an inconsistent drawing designation. | Certain
+
+A-31 | A2.01B, A3.03, A8.01 | The garage door is illustrated as a solid horizontal-panel door in elevation, with no glazing configuration indicated in the architectural opening schedule. | High
+
+A-32 | A4.01, A8.01 | The attic is assigned plywood sheathing in the finish schedule, but no corresponding attic floor assembly is defined among the horizontal assemblies. | Certain
+
+A-33 | A2.00, A8.01 | Crawlspace 21 is identified as a numbered room with a scheduled exterior door but has no room-finish schedule entry defining its floor, wall or ceiling finishes. | Certain
+
+A-34 | A2.01A, A3.20, A6.01, A8.01 | The entry hall has a distinctive wood ceiling treatment indicated graphically, but the room finish schedule contains no ceiling finish information to coordinate it with the wall and roof details. | Certain
+
+### B. Dimensional and geometric integrity
+
+B-1 | A2.01 | The upper overall horizontal dimension chain totals 72′-0½″, while the lower chain totals 72′-1½″ between the same outer grids A and H. | Certain
+
+B-2 | A2.01, A2.01A | The dimension between grids C and D is shown as 6′-10½″ on the overall first-floor plan and 6′-11½″ on the enlarged south plan. | Certain
+
+B-3 | 1/A2.01B | The north building's upper horizontal subdivision of 22′-10″ plus 11′-5″ totals 34′-3″ rather than the indicated overall dimension of 34′-4″. | Certain
+
+B-4 | 1/A3.02 | The north elevation dimensions the difference between Level 1 at 508′-0″ and the crawl-space datum at 501′-0″ as 6′-0″, although the arithmetic difference is 7′-0″. | Certain
+
+B-5 | 1–2/A3.22, A3.10 | Eighteen risers at the indicated 6 11/16 inches produce a total rise of 120⅜ inches rather than the specified 120-inch floor-to-floor height. | Certain
+
+B-6 | A2.01B, A3.22 | The stair sections establish nine upper treads and seven lower treads, but the plans do not clearly dimension the corresponding 8′-3″ and 6′-5″ runs and intervening landing independently of adjacent partition dimensions. | High
+
+B-7 | A2.01B, A3.22 | The intermediate stair landing has no explicit elevation to reconcile the two flights, the adjacent windows and the powder-room enclosure below. | Certain
+
+B-8 | A2.01B, A3.22 | The finished clear stair widths and landing dimensions are not explicitly established, particularly at the turn and handrail projections. | High
+
+B-9 | A2.01B, A3.21, 3/A7.10 | The garage floor is 1′-0″ below Level 1, but no complete tread, riser and landing dimensions are provided at either communicating doorway. | Certain
+
+B-10 | A4.00, E-2 | The E-2 wall dimension string indicates 1 inch of rigid insulation, while its material leader specifies 1½ inches. | Certain
+
+B-11 | A4.00, E-3 | The E-3 wall dimension string indicates 1 inch of rigid insulation, while its material leader specifies 1½ inches. | Certain
+
+B-12 | A4.00, E-4 | The E-4 wall dimension string indicates 1 inch of rigid insulation, while its material leader specifies 1½ inches. | Certain
+
+B-13 | A4.00, E-3 | The dimensioned E-3 layers of ½-inch gypsum, 5½-inch studs, 1-inch insulation, ½-inch plywood, ¾-inch furring and 5/16-inch siding total 8 9/16 inches rather than the indicated 8-inch overall thickness. | Certain
+
+B-14 | A4.00, E-2 and E-4 | Using the specified 1½-inch rigid insulation instead of the dimensioned 1-inch layer increases both wall assemblies by ½ inch beyond their stated overall thicknesses. | Certain
+
+B-15 | A4.00, E-1 | The foundation-wall assembly dimensions the interior insulating layer at 2 inches but labels the crawl-space rigid insulation as ½ inch. | Certain
+
+B-16 | A4.01, F-2 | The F-2 assembly gives a fixed overall thickness of 10 9/16 inches while permitting finish material from ⅜ to ½ inch, leaving an unresolved ⅛-inch variation. | Certain
+
+B-17 | A4.01, F-1 and F-2 | The typical wood floor and minimum-thickness thinset tile assemblies differ in elevation by 1/16 inch before accounting for the permitted additional tile thickness, with no dimensioned transition detail. | High
+
+B-18 | A2.00, A3.10 | The lowered crawl-space floor is identified at −7′-0″ and the remaining area at −6′-0″, but the plan does not fully dimension the location and construction of the one-foot transition. | High
+
+B-19 | A2.00, A3.01, A5.10 | The crawl-space access area includes floor and exterior grade elevations of −7′-0″ and approximately −8′-0″ without a dimensioned door threshold, ramp length or landing profile. | High
+
+B-20 | A2.01A, A3.01, A3.02 | The entry ramp has no dimensioned overall run or complete set of spot elevations from the adjoining path to the entrance landing. | Certain
+
+B-21 | A2.01A, A3.01, A3.02 | The entrance drawings show a nominal 1′-6″ difference between Level 1 and adjacent grade but do not provide sufficient dimensions to lay out the accessible-looking approach and verify its actual slope. | High
+
+B-22 | A2.01A, A2.01B, A8.01 | Numerous interior door openings lack explicit jamb locations, and the general six-inch offset note does not resolve openings located away from intersecting walls or within angled partitions. | High
+
+B-23 | A2.01B, A3.03, A8.01 | The upstairs guest suite's diagonal partition geometry does not fully establish the locations of its door openings, returns and intersection points through independent layout dimensions. | High
+
+B-24 | A2.01A, A2.01B, A3.01–A3.03 | Several staggered window openings lack individually identifiable sill or head elevations, requiring the contractor to derive positions from incompletely dimensioned elevation graphics. | High
+
+B-25 | A2.03, A3.01–A3.03 | The diagonally sloping roof planes are not accompanied by a coordinated corner-elevation schedule establishing all roof-edge, intersection and low-point elevations. | High
+
+B-26 | A3.20, A3.21, A4.10, A4.11 | Multiple wall sections and roof details mark top-of-framing locations as “VARIES” or with an unnumbered datum without directly identifying the controlling elevation or grid-specific framing height. | High
+
+B-27 | A5.01, A5.10, 4/A5.30, 6/A5.30 | The deck transition details indicate equal risers and finish-board dimensions but do not clearly establish the finished elevation of each intermediate deck and stair surface. | High
+
+B-28 | A5.01, A5.10 | The exterior stair between the pool deck and grade has no complete tread-depth, riser-height or total-rise dimension chain. | Certain
+
+B-29 | A5.01, A5.10, A5.30 | The deck railing and gate layouts lack a complete dimension chain establishing post spacing, corner locations and railing termination points. | Certain
+
+B-30 | A5.20, A5.01 | The pool section provides a foundation elevation but does not dimension the pool's internal water depth, waterline, freeboard or longitudinal bottom profile. | Certain
+
+B-31 | A7.01, A7.02 | Several custom cabinet and shelving elevations omit overall widths, individual component depths or setting-out dimensions needed to prepare fabrication drawings without scaling. | High
+
+B-32 | 1/A7.10, 9/A7.01 | The elevated bunk is dimensioned in section for width and vertical clearance but lacks a complete dimensioned plan establishing its platform length, ladder position and guard opening. | High
+
+B-33 | A6.01 | Lighting fixtures, ceiling fans and ceiling-mounted equipment are predominantly located graphically without dimension strings, centerline offsets or written alignment rules sufficient for precise layout. | Certain
+
+B-34 | A6.01, A3.10 | Ceiling elevations are explicitly identified at the entry and south hallway, but most other flat and sloped ceiling conditions lack a coordinated finished-height schedule. | High
+
+B-35 | A1.01, G0.01 | The site plan relies on field verification for principal building-location dimensions without establishing a complete dimensioned relationship to surveyed property boundaries or a construction benchmark. | Certain
+
+### C. Specification-to-drawing alignment
+
+C-1 | A8.01 window schedule, specifications p. 3 | The window schedule specifies Marvin Ultrex products in Stonewhite with individual product codes, while the specifications require Andersen 400 Series windows. | Certain
+
+C-2 | A8.01, G0.11, specifications p. 3 | The specified Andersen windows have not been coordinated with the scheduled Marvin unit dimensions, frame configurations and project-specific thermal performance values. | High
+
+C-3 | A3.01, A3.02, A4.00, specifications pp. 2–3 | The specifications locate WD-3 Thermory cladding on the south and west façades, while the architectural elevations assign wood cladding primarily to the south and east façades. | Certain
+
+C-4 | Specifications pp. 2–3 | The exterior covering specifications assign both Thermory wood cladding and HardiePlank lap siding to the west façade without defining their respective extents. | Certain
+
+C-5 | A4.00 E-2, specifications p. 2 | The connector exterior wall is detailed with 2×8 studs, whereas the framing specification requires all conditioned exterior walls to be 2×6. | Certain
+
+C-6 | A4.00 E-2, E-3 and E-4, specifications p. 4 | The drawings call out 1½-inch rigid insulation and separate ½-inch plywood, while the specification calls for a 1-inch R-6 insulated ZIP Board system. | Certain
+
+C-7 | A4.00, A4.11, specifications p. 4 | The drawings show a separate weather barrier outside the plywood sheathing, whereas the specified insulated ZIP system is not accompanied by a coordinated explanation of whether the separate barrier is retained or replaced. | High
+
+C-8 | A4.00 E-1, G0.11, specifications p. 4 | The ½-inch crawl-space insulation leader conflicts with the specified 2-inch XPS stem-wall insulation and the stated R-10 foundation-wall performance. | Certain
+
+C-9 | G0.11, specifications p. 4 | The project ceiling insulation value is R-53 on the code summary but R-49 in the specifications. | Certain
+
+C-10 | Specifications p. 4 | The specified R-38 fiberglass insulation plus R-15 rigid insulation adds to R-53 rather than the stated R-49. | Certain
+
+C-11 | G0.11, specifications p. 1 | The specifications commit the project to HERO construction, while the code summary describes ordinary prescriptive compliance without identifying the additional HERO requirements or verification criteria. | High
+
+C-12 | A4.01 R-1, specifications p. 4 | The roof assembly indicates a 1¾-inch standing-seam roof profile dimension, while the specified Sheffield product is identified as a 1½-inch SnapLock profile. | High
+
+C-13 | A2.03, 3/A3.20, 5/A4.13, specifications pp. 1 and 4 | The specification describes roofs as 3:12 diagonal slopes without identifying exceptions for the 2:12 connector roof and ¼:12 porch overhang. | Certain
+
+C-14 | A4.01 R-1, 4/A4.11, specifications p. 4 | The specification requires a walkable metal roof, but the drawn roof assembly provides no continuous support immediately beneath the metal panels or defined verification of walkability over furring. | High
+
+C-15 | A4.01 F-1 through F-4, specifications p. 2 | The floor assemblies identify plywood sheathing, while the specifications require ¾-inch AdvanTech tongue-and-groove subflooring. | Certain
+
+C-16 | A4.01 F-7, specifications p. 2 | The deck assembly dimensions WD-5 decking at 1 inch thick, but the specification gives a nominal 1×6 product without establishing whether its actual finished thickness matches the detail. | Moderate
+
+C-17 | A2.01A, specifications p. 3 | The enlarged entrance plan specifies a wet-laid SS-3 ramp, while the concrete specification requires SS-2 limestone on concrete at the front porch and ramp. | Certain
+
+C-18 | Specifications p. 3 | The material location list assigns Heather Grey flagstone SS-3 to the entry ramp, contradicting the subsequent concrete scope assigning SS-2 to the same ramp. | Certain
+
+C-19 | A8.01, specifications pp. 3–5 | Powder Room 14 is scheduled as carpet despite the specification assigning limestone to the powder room and restricting carpet to the master closet. | Certain
+
+C-20 | A4.01 F-2, A8.01, specifications pp. 3–5 | The common F-2 designation covers both limestone and several ceramic or porcelain tile selections without a drawing-level distinction between the different floor build-ups and installation requirements. | High
+
+C-21 | A2.01B, A4.01, specifications p. 5 | The specifications require a lowered F-3 shower subfloor in Rooms 07 and 18, but the upstairs shower area is not clearly designated for that assembly on the enlarged plan. | High
+
+C-22 | A4.00 W-1 through W-4, A2.01A, specifications p. 4 | The required acoustic treatment between the two downstairs bedrooms and at Bathroom 11 is not consistently identified through insulated partition tags or a dedicated acoustic wall assembly. | Certain
+
+C-23 | A8.01, specifications p. 3 | Exterior door 03-1 is scheduled as metal but included in the specification's group of Jeld-Wen wood-and-glass exterior doors. | Certain
+
+C-24 | A8.01, specifications p. 3 | The specification references exterior doors 03-01 and 06-01, while the architectural schedule uses 03-1 and 06-1. | Certain
+
+C-25 | A8.01 door 06-2, specifications p. 5 | The scheduled wood rail-and-stile door with frosted glazing is not identified as an exception to the general molded solid-core interior door specification. | High
+
+C-26 | A8.01 door 18-2, specifications pp. 9–10 | The upstairs shower door is scheduled with no frame but specified as semi-framed. | Certain
+
+C-27 | 2/A3.03, A3.21, A8.01, specifications p. 2 | The specified garage door includes long-panel windows, but the garage elevations depict an unglazed sectional door. | Certain
+
+C-28 | A4.12, specifications p. 2 | The garage door head and jamb details call for Accoya framing, while the WD-2 material location list identifies exterior window jambs and the front door frame without including the garage door surround. | High
+
+C-29 | A8.01, A7.01, specifications pp. 4–6 | The WD-1 finish scheduled for the reading-nook walls conflicts with the specification's explicit requirement for WD-4 tongue-and-groove walls at the bunk nook. | Certain
+
+C-30 | A8.01, A7.01, specifications p. 6 | The entry-hall wall finish schedule conflicts with the specified custom WD-4 tongue-and-groove wall and ceiling installation. | Certain
+
+C-31 | 1/A7.01, 2/A7.01, specifications p. 6 | Kitchen backsplash details require 6 mm SS-1 material, while the specification leaves backsplash thickness to be determined. | Certain
+
+C-32 | G0.11, A3.01–A3.03, specifications p. 7 | The architectural fixture count and elevations identify five exterior hydrants, whereas the plumbing specification identifies three exterior hose bibs as Aqua Hydrants without clarifying the remaining two. | Certain
+
+C-33 | A3.01–A3.03, specifications p. 7 | The elevations specify Aquor House Hydrant V2+ units, while the specification uses the different and less specific designation “Aqua Hydrants.” | High
+
+C-34 | G0.11, specifications p. 7 | The fixture count includes one bathtub, while the specification separately selects a Toto master bathtub and a Signature Hardware guest bathtub. | Certain
+
+C-35 | A5.01, A5.10, specifications p. 3 | The specification describes 48-inch pool fencing and stair railings on both sides without reconciling the 36-inch plan note and 26-inch elevation note at the exterior stair. | High
+
+C-36 | A2.00, A3.10, specifications p. 2 | The specified 60-to-72-inch sealed crawl space is not reconciled with the additional lowered floor area shown 7 feet below Level 1. | High
+
+C-37 | A2.03, A2.01B, specifications pp. 1 and 11 | The drawings depict an installed rooftop solar array and garage control equipment, while the utility specification limits its instruction to making the building solar-ready. | Certain
+
+C-38 | A2.01B, specifications p. 8 | The garage plan identifies a 240V 60A outlet, while the specification calls for a hardwired EV charger at that location. | Certain
+
+C-39 | A6.01, specifications p. 9 | The reflected ceiling plan calls for CAT6E cabling, whereas the network specification requires CAT6A Ethernet cabling. | Certain
+
+C-40 | A6.01, specifications p. 9 | The reflected ceiling plan calls for male terminations at the network panels, while the specification requires more than 24 inches of unterminated cable beyond each mounting panel. | Certain
+
+C-41 | A6.01, specifications p. 8 | The lighting schedule describes all 70 L1 interior downlights as adjustable gimbal fixtures, while the specification distinguishes 41 sloped recessed fixtures within the total of 70. | High
+
+C-42 | A6.01, A7.01, A3.22, specifications p. 8 | The specification establishes 75 linear feet of interior strip lighting, but the architectural fixture schedule counts only two units without allocating the specified length among the individual installations. | High
+
+C-43 | A4.12, A6.01, specifications p. 8 | The garage door header contains an LED strip-lighting callout that is not separately identified in the lighting schedule or included in the specified interior strip-lighting locations. | High
+
+C-44 | A2.00, A5.01, A5.20, specifications p. 10 | The architectural pool section shows a single horizontal concrete foundation slab without illustrating how the specified pool depth changes from 5′-6″ to 4′-0″ at the east end. | High
+
+C-45 | A5.01, A5.20, specifications p. 10 | The specifications identify the water surface as 2 feet below Level 1, while the deck plan identifies the top of the pool wall at the same elevation without defining the required freeboard. | High
+
+C-46 | A7.10, specifications p. 6 | The specification references sheet A8.10 for the custom bunk-bed nook, but the applicable detail is on A7.10 and no A8.10 is included. | Certain
+
+C-47 | G0.01, specifications pp. 1–11 | The drawing reference to Division 8 door data does not correspond to a numbered specification division in the provided project booklet. | Certain
+
+C-48 | A1.01, specifications pp. 1–2 | The specifications state that drawing elevations and topography are approximate and not based on actual grade, while the architectural site and foundation drawings use those conditions to establish building, deck and pool relationships. | High
+
+### D. Building envelope and building science
+
+D-1 | A4.00 E-2, E-3 and E-4, 4/A4.11 | The wall assemblies place rigid insulation between the insulated studs and exterior plywood, with the weather barrier outside the plywood, but do not detail how the exterior plywood is supported and fastened through the continuous insulation. | High
+
+D-2 | A4.00, A4.10–A4.13, specifications p. 4 | The transition between the specified insulated ZIP system and the separately drawn plywood, rigid insulation and weather-barrier layers is unresolved at openings, corners and roof intersections. | High
+
+D-3 | A4.00, A4.11, specifications p. 4 | The mixed-humid-climate wall design does not establish a coordinated vapor-permeance or drying strategy for the insulated sheathing, separate weather barrier and interior finishes. | Moderate
+
+D-4 | A4.00 E-2, E-3 and E-4 | The 1×4 pressure-treated furring is identified as an air gap, but its orientation, spacing and configuration for continuous drainage and ventilation are not specified. | High
+
+D-5 | A4.00 E-4, A3.01, A3.02 | The vertically expressed wood siding requires a coordinated support arrangement, but the details do not show how horizontal attachment support will preserve a continuous vertical drainage path. | High
+
+D-6 | A4.00, A4.10–A4.13 | Insect screens are shown at selected perimeter conditions, but the upper and lower ventilation openings and continuity of the rainscreen cavity are not comprehensively detailed. | High
+
+D-7 | 1–3/A4.11 | Typical window details label flashing membrane but do not establish a complete sill-pan strategy with end dams, back dam, corner treatment and positive discharge to the exterior. | High
+
+D-8 | 1–3/A4.11 | The window head, jamb and sill details do not clearly define the sequencing and shingle-lapping of the flashing membrane with the wall weather barrier. | High
+
+D-9 | A4.10, A4.11 | The window details do not identify a continuous interior perimeter air seal between the window units, custom wood surrounds and rough openings. | High
+
+D-10 | 1–4/A4.13 | The custom corner-window details show closely adjoining frames and cladding returns without a complete three-dimensional flashing treatment at intersecting jambs and sills. | High
+
+D-11 | 4/A4.10, 8/A4.10 | The mirrored entry-window recesses and nonstandard angled jambs lack explicit drainage and air-sealing details at their concealed intersections with the window frames. | High
+
+D-12 | 3/A4.10, 6/A4.10 | The nearly flush entry threshold and adjacent stone paving lack a clearly defined waterproof sill pan with end dams and an exterior drainage outlet. | High
+
+D-13 | 3/A4.10, 6/A4.10, 1/A3.20 | The raised exterior stone surfaces and steel toe guards create potential water-retention conditions without a detailed means of draining the threshold and perimeter recesses. | High
+
+D-14 | A4.00 E-1, 5/A4.11 | The CMU foundation assembly identifies parging and vapor barriers but does not clearly specify a complete exterior below-grade dampproofing or waterproofing system at soil-retaining walls. | High
+
+D-15 | A4.00 E-1, A4.11, A7.10 | Foundation details do not clearly identify a capillary break between masonry and the wood sill or its integration with the wall air and water control layers. | High
+
+D-16 | A3.20, A4.00 E-1, specifications p. 2 | The specified reinforced 20-mil crawl-space liner is not developed into a complete installation detail covering ground laps, seams, perimeter attachment, piers and penetrations. | Certain
+
+D-17 | A4.00 E-1, A4.11, specifications p. 4 | The sealed crawl-space perimeter insulation and vapor-barrier details do not establish how termite inspection access will be maintained at the top of the foundation wall. | High
+
+D-18 | A2.00, A3.01, A8.01 door 21-1 | The sealed crawl-space access door is specified as metal in a hollow-metal frame without an insulation value, weather seals, thermal break or airtight threshold detail. | High
+
+D-19 | A3.20, A4.11, A7.10 | The rim-joist and foundation details do not consistently show continuity between the exterior wall air barrier, floor-edge insulation and sealed crawl-space boundary. | High
+
+D-20 | A4.01 F-5, 3/A7.10 | The garage slab vapor barrier is shown below the slab but its termination and seal at the adjoining CMU foundation wall are not clearly detailed. | High
+
+D-21 | A4.01 R-1, 4/A4.11 | The roof assembly places the weather barrier below the 3-inch rigid insulation and above the plywood, but no separate drainage or underlayment strategy is identified directly beneath the elevated metal roofing. | High
+
+D-22 | A4.01 R-1, A4.10–A4.12 | The roof furring is identified as an air gap and the soffits are described as vented, but a continuous ventilation path with defined intake and high-side exhaust openings is not shown. | High
+
+D-23 | A4.01 R-1, A4.11, specifications p. 4 | The compact insulated roof does not clearly distinguish ventilation above the rigid insulation from ventilation of the fiberglass-filled framing cavities. | High
+
+D-24 | A4.01 R-1, specifications p. 4 | The roof specification identifies 12-inch fiberglass batts within a 16-inch framing depth without defining the location and treatment of the remaining cavity or how the insulation is supported against the intended air-control layer. | High
+
+D-25 | A4.01 R-1, 4/A4.11 | The roof-edge transition from continuous rigid insulation to solid 2×4 overhang framing lacks a clearly established thermal and air-barrier continuity detail at the wall top. | High
+
+D-26 | 4/A4.11, 6/A4.12 | Roof-to-wall weather-barrier continuity is not fully resolved at the upper and lower roof intersection, particularly behind the gutter and sidewall flashing. | High
+
+D-27 | 6/A4.12 | The confined gutter at the intersecting roof planes lacks an explicit emergency overflow route or overflow detail protecting the adjacent wall and concealed roof assembly. | High
+
+D-28 | 5/A4.13, A2.03 | The low-slope porch overhang is drawn falling toward the building wall without a clearly detailed collection point or positive drainage outlet at the wall-side low edge. | High
+
+D-29 | A2.03, 5/A4.13, specifications p. 4 | The specified snap-lock metal roofing is not demonstrated to be suitable for the ¼:12 porch roof slope, which warrants a separately approved low-slope roofing solution. | High
+
+D-30 | A2.03, 3/A3.20, specifications p. 4 | The 2:12 connector roof is not accompanied by confirmation that the selected standing-seam profile, underlayment and seam treatment are approved for that slope. | Moderate
+
+D-31 | A2.03, A3.01–A3.03 | The diagonal roof slopes and indicated standing-seam orientations are not coordinated with a complete downhill drainage path and gutter arrangement at every receiving edge. | High
+
+D-32 | 5/A4.13 | The steel-framed porch overhang penetrates the insulated exterior wall without a detailed thermal-break or continuous air- and water-sealing treatment around the steel. | High
+
+D-33 | 3/A5.30, 5/A5.30, 6/A5.30 | The deck-to-house details do not establish a complete waterproofing and drainage strategy at deck attachments, nearly flush door thresholds and wall penetrations. | High
+
+D-34 | A2.03, A4.11, specifications pp. 4 and 9 | Roof-mounted solar equipment and associated cable routes lack architectural flashing and weather-barrier integration details at attachment and penetration locations. | High
+
+D-35 | A3.01–A3.03, specifications p. 4 | Rain chains are specified at roof drainage points, but collection-pot dimensions, splash protection and overflow paths are not established at the adjacent foundations and exterior walking surfaces. | High
+
+D-36 | A4.00 E-1, A3.20, specifications pp. 2 and 4 | The specifications allow stormwater collection and foundation drainage to share piping without defining measures to prevent concentrated roof runoff from backing into the foundation drainage system. | Moderate
+
+D-37 | A2.01B, A4.00, A4.01, A8.01 | The boundary between finished guest accommodations and the unfinished attic is not clearly defined as either inside or outside the thermal and air enclosure. | High
+
+D-38 | 1/A4.12 through 8/A4.12, A8.01 | The garage door perimeter details do not identify continuous weather seals or the head, jamb and slab-edge air-sealing provisions corresponding to the specified insulated garage door. | High
+
+### E. Code and life safety
+
+E-1 | G0.11 | The code summary identifies the North Carolina Residential Code as governing but bases portions of its height, area and occupancy analysis on IBC Table 503 without explaining the relationship between the two code frameworks. | High
+
+E-2 | G0.11, A2.01B, A8.01 | The unresolved designation of Office 13 as a possible fourth bedroom prevents a reliable assessment of the sleeping-room egress and garage-separation requirements applicable to that room. | High
+
+E-3 | A2.01B, A8.01 door 13-2 | If Office 13 is intended as the fourth bedroom, its direct communicating door to the garage presents a sleeping-room separation concern requiring resolution. | High
+
+E-4 | A2.01B, A4.00 W-3, A8.01 | The architectural documents do not explicitly identify the garage-to-dwelling wall assembly as a required garage separation or define its continuity at concealed spaces and intersections. | High
+
+E-5 | A2.01B, A4.01 F-1 and F-2, A3.10 | The floor assemblies above the garage show ½-inch gypsum board rather than identifying the enhanced garage-ceiling protection normally required below habitable rooms. | High
+
+E-6 | A2.01B, A3.10, A4.01 | No garage-separation detail establishes the protection of supporting framing beneath the upstairs guest bedroom and bathroom. | High
+
+E-7 | A2.01B, A8.01 doors 13-2 and 16-1 | Garage communicating doors are scheduled as solid-core wood without a specified minimum qualifying thickness, fire-protection rating or equivalent documented performance. | High
+
+E-8 | A8.01 doors 13-2 and 16-1, specifications p. 5 | The garage communicating doors lack defined closing and latching hardware necessary to establish compliance with applicable garage-separation requirements. | Moderate
+
+E-9 | A2.01B, A6.01, A4.00 | No architectural detail addresses the maintenance of garage separation at recessed fixtures, service penetrations and other openings through the protected surfaces. | High
+
+E-10 | A2.01B, A6.01 | A supply grille is indicated in the garage ceiling without identifying whether it serves an independent garage system or how the garage separation is maintained at the opening. | High
+
+E-11 | A2.01B, A3.21 | The 12-inch floor-level difference at garage communicating doors lacks a complete stair and landing arrangement demonstrating safe passage and compliant door operation. | High
+
+E-12 | A2.01A, A2.01B, A2.02, A8.01 | No sleeping-room window is expressly designated as an emergency escape and rescue opening, and the schedule does not provide net clear opening dimensions or areas. | Certain
+
+E-13 | A2.01A, A8.01 | Second Bedroom 09 is served predominantly by fixed windows, leaving the 2′-6″ × 4′-0″ Type 8C casement in the adjoining reading nook as the apparent escape opening without documented clear-opening compliance. | High
+
+E-14 | A2.01B, A2.02, A8.01 | The upstairs guest bedroom relies on nominal 3′-0″ × 3′-0″ casements for its apparent operable escape openings without manufacturer-specific verification of minimum clear width, height and area. | High
+
+E-15 | A2.01A, A5.01, A8.01 door 06-1 | The master bedroom's exterior door opens into the pool enclosure, but the drawings do not establish the emergency escape route beyond the enclosure or coordinate its operation with pool-safety requirements. | High
+
+E-16 | A2.01B, A8.01 | Office 13 has predominantly fixed glazing and no expressly documented compliant emergency escape opening if it is intended for sleeping use. | High
+
+E-17 | A2.01A, A2.01B, A3.01–A3.03 | Bedroom window sill heights are not consistently dimensioned relative to finished floors to demonstrate that emergency openings are accessible. | High
+
+E-18 | A8.01 window schedule, A2.01A, A3.20 | The glazing schedule does not identify safety glazing at the tall entry-hall windows immediately adjacent to exterior doors. | Certain
+
+E-19 | A8.01, A2.01A, A7.02 | The windows adjacent to the master bathtub and within the downstairs bathtub surround have no scheduled safety-glazing designation. | Certain
+
+E-20 | A3.22, A8.01 | Windows adjacent to the interior stair flights and landing are not identified as safety glazing or evaluated against the applicable hazardous-location clearances. | High
+
+E-21 | A3.02, A8.01 | Large fixed windows adjacent to the south deck and exterior doors lack safety-glazing designations or a documented assessment of their proximity to walking surfaces and door openings. | High
+
+E-22 | A8.01 doors 07-2 and 18-2 | The shower doors are scheduled as clear glass without specifying tempered or otherwise compliant safety glazing. | Certain
+
+E-23 | A8.01 doors 01-1, 01-2, 06-1 and 06-2 | Glazed door leaves are scheduled without a safety-glazing requirement for their glass panels. | Certain
+
+E-24 | A3.22 | The interior stair sections do not identify the minimum clear headroom measured vertically from the stair nosing line and landing surfaces. | Certain
+
+E-25 | A3.22, 8/A7.01 | The handrail drawings do not provide a complete graspable profile, wall clearance, return configuration or continuity detail at changes in direction. | High
+
+E-26 | A2.01B, A3.22 | The upper stair opening and intermediate landing lack a coordinated guard detail establishing protection at all open sides. | High
+
+E-27 | A5.01, 4/A5.10 | The 26-inch railing dimension shown at the exterior deck stair is substantially below a typical compliant stair handrail or guard height and contradicts the plan. | High
+
+E-28 | A5.01, A5.10, specifications p. 3 | The cable railings lack specified maximum clear openings, allowable cable deflection and infill spacing needed to demonstrate guard compliance. | High
+
+E-29 | A5.01, A5.10, specifications p. 3 | Horizontal cable railings are used as a pool barrier without demonstrating compliance with restrictions on climbable barrier configurations and permissible openings. | High
+
+E-30 | A5.01, A5.10, A5.20, specifications pp. 3 and 10 | The south pool edge is intentionally left unfenced, but the documents do not establish a continuous compliant barrier height along the entire changing grade and at adjoining deck transitions. | High
+
+E-31 | A5.01, A8.01 doors 22-1 and 22-2 | The pool gates specify generic gate-latch hardware without self-closing, self-latching, release-height and opening-direction requirements. | Certain
+
+E-32 | A2.01A, A5.01, A8.01 | Door 06-1 opens directly from the master bedroom into the pool enclosure without an identified alarm, approved protective device or coordinated alternative barrier provision. | High
+
+E-33 | A5.01, A5.10, A5.20 | Pool-side deck edges and the transitions between the upper deck, lower deck, stairs and retaining walls lack a complete guard-height and fall-protection analysis based on adjacent grade. | High
+
+E-34 | 1/A7.10, 9/A7.01 | The elevated sleeping platform has an indicated 18-inch railing above the platform but no documented effective guard height above the mattress, maximum mattress thickness or guard-opening criteria. | High
+
+E-35 | 1/A7.10, A7.01 | The custom elevated bunk lacks a dimensioned ladder, handhold, guard opening and safe access detail appropriate to its elevated sleeping use. | High
+
+E-36 | A2.01A, A3.20, A8.01 | The two 4-foot-wide entry doors swing outward onto exterior landings, but the clear landing depths and unobstructed maneuvering space beyond the door swings are not explicitly established. | High
+
+E-37 | A2.01A, A3.01, A3.02 | The entrance ramp lacks sufficient slope, landing and clear-width information to establish safe use or verify any intended accessible route. | High
+
+E-38 | A2.01B, A8.01 door 14-1 | The powder-room door is scheduled at only 1′-10″ wide, creating a significant usability and accessibility concern requiring confirmation of the intended clear opening. | High
+
+E-39 | A2.01A, A2.01B, A7.02 | The bathroom plans do not consistently dimension finished clearances at toilets, vanity fronts, shower entries and door swings, particularly in the powder room and angled upstairs bathroom. | High
+
+E-40 | A6.01, specifications p. 9 | Complete smoke and carbon monoxide detection systems are specified, but no device locations are identified on the architectural reflected ceiling plans for coordination with bedrooms, circulation spaces and ceiling geometry. | Certain
+
+E-41 | A4.00 E-1, A3.20, specifications p. 4 | The crawl-space rigid foam insulation is shown exposed without identifying its permitted exposed-use classification or any required ignition or thermal barrier. | High
+
+E-42 | A3.10, A4.00, A4.12, A7.10 | The drawings do not identify fireblocking provisions at concealed vertical-to-horizontal framing transitions, unusually tall wall cavities and interconnected built-in cavities. | High
+
+E-43 | A2.01A, A4.01 F-3, A7.02 | The shower assemblies do not identify an approved waterproof receptor or liner system beneath the tile and mortar bed. | Certain
+
+E-44 | A2.01A, A7.02 | Grab bars are shown at the master toilet, bathtub and shower without a coordinated dimensional or performance specification establishing secure support and intended accessibility clearances. | High
+
+E-45 | A2.01B, A3.22 | The powder-room fixtures are located beneath the upper stair flight without a dimensioned finished headroom envelope at the required fixture clearances. | High
+
+### F. Constructability
+
+F-1 | A4.00, A4.11 | The wall assembly combines exterior plywood, continuous rigid insulation and pressure-treated furring without specifying the attachment method needed to maintain a flat, stable cladding substrate through the insulating layer. | High
+
+F-2 | A4.00 E-3 and E-4, A4.13 | Different cladding thicknesses and inconsistent overall wall dimensions leave the alignment of wood siding, fiber-cement siding and corner trim unresolved at material transitions. | High
+
+F-3 | A4.10, A4.11, A8.01, specifications p. 3 | The custom Accoya window surrounds are detailed without coordinated manufacturer-specific frame profiles, installation clearances or rough-opening dimensions for the specified replacement window system. | High
+
+F-4 | 1–3/A4.11 | The frame-angle attachment is labeled but lacks material, size, spacing, fastening and tolerances necessary to fabricate and install the projecting window surrounds. | Certain
+
+F-5 | 4/A4.10 | The mirrored entry-window jambs incorporate ¼-inch mirror panels, angled substrates, blocking and adjacent window frames without a defined installation sequence, removable trim or replacement-access detail. | High
+
+F-6 | 4/A4.10, 2/A3.20 | The asymmetrical 45-degree and 30-degree entry-window jambs are dimensioned diagrammatically but lack complete fabrication dimensions and tolerances for the repeated mirror assemblies. | High
+
+F-7 | A4.10, A4.11, specifications p. 2 | The specified 2×6 Accoya stock is not reconciled with the full range of projecting window-frame sections, corner configurations and entry-door surrounds shown in the details. | High
+
+F-8 | A4.01 R-1, 4/A4.11 | The roof uses 1×2 furring over 3 inches of rigid insulation without a defined fastening or bearing arrangement for the standing-seam clips and roof-edge construction. | High
+
+F-9 | A2.03, A4.01, A4.12 | The diagonal roof geometry requires coordinated panel start lines, tapered perimeter cuts and termination conditions that are not established by the seam orientation graphics alone. | High
+
+F-10 | 6/A4.12 | The narrow roof-intersection gutter beneath the adjoining roof edge has no identified installation clearance or maintenance access for cleaning, repair and replacement. | High
+
+F-11 | 5/A4.13, specifications p. 1 | The concealed steel porch-support system is not coordinated with the architectural wall cavity, insulation, cladding attachments and locations of adjacent glazing. | High
+
+F-12 | 5/A4.13 | The porch overhang detail does not establish a serviceable construction sequence for the continuous metal skin, steel perimeter framing, flashing and concealed soffit panels. | Moderate
+
+F-13 | A4.01 F-2, specifications pp. 3–4 | The specified natural limestone flooring is shown over a single ¾-inch subfloor with thinset but without a coordinated secondary underlayment or installation system suitable for natural stone over wood framing. | High
+
+F-14 | A4.01 F-2 and F-3 | The floor assemblies do not identify a tile backer board, uncoupling membrane or other approved bonding substrate between the wood subfloor and thinset tile. | High
+
+F-15 | A4.01 F-3, A2.01A, specifications p. 5 | The recessed shower assembly requires a transition from 2×10 to 2×8 joists, but the architectural plans do not define the exact limits and perimeter construction of the recessed framing. | High
+
+F-16 | A4.01 F-3, A7.02 | The sloped shower mortar bed is given a single thickness without defining drain elevations, minimum perimeter thickness or how the slope is accommodated within the flush-floor transition. | High
+
+F-17 | A2.01A, A4.01, specifications p. 6 | Master-bath hydronic floor heating is required, but the architectural floor assemblies do not allocate depth for the heating installation or coordinate it with the adjoining wood floor and recessed shower. | High
+
+F-18 | 3/A7.02, A4.11 | The bathtub-window elevation requires waterproof tile inside the window frame and a sloping sill, but the typical window detail shows wood trim without a dedicated wet-area jamb and sill construction. | Certain
+
+F-19 | 6/A7.02, A2.01A | The master shower's glass, seat, grab bars, hand shower and controls are shown without a coordinated dimensioned plan establishing attachment clearances and waterproofing at penetrations. | High
+
+F-20 | 9–10/A7.02, A4.00 | Grab bars and bathroom accessories are indicated on elevations, but corresponding concealed wall reinforcement is not identified before drywall and tile installation. | High
+
+F-21 | A2.01A, A7.01, specifications p. 10 | The 3-foot nominal clearance between the kitchen island and opposing cabinetry is not coordinated with the operating envelopes of the oven, dishwasher and adjacent drawers. | Moderate
+
+F-22 | 1/A7.01, specifications p. 10 | The nominal 30½-inch oven cabinet opening is not reconciled with the selected 30-inch wall oven's actual cabinet, ventilation and installation-clearance requirements. | Moderate
+
+F-23 | 1/A7.01, A3.10 | The ceiling-mounted kitchen hood intersects a diagonally sloped ceiling without a dimensioned mounting height, enclosure transition or architectural support interface. | High
+
+F-24 | A2.01A, 1/A7.01 | The long kitchen backsplash window, upper cabinets and SS-1 backsplash are not accompanied by a coordinated sill and countertop section establishing the available installation clearances. | High
+
+F-25 | A7.01, specifications p. 6 | The stone-clad kitchen island has tapered end conditions without a fabrication detail establishing internal support, edge treatment and concealed attachment of the SS-1 surfaces. | High
+
+F-26 | A2.01A, 2/A7.10 | The recessed display shelves within W-2 partitions interrupt the wall build-up, but the shelf detail does not establish how the specified plywood layer and adjacent finishes continue around the recesses. | High
+
+F-27 | 1/A7.10 | The bunk platform framing is described only as “FRAMING AS NEEDED,” leaving its support, attachment to adjoining walls and coordination with the recessed shelving undefined. | Certain
+
+F-28 | 1/A7.10, 9/A7.01 | The sloped bunk ladder projects into the bedroom, but its footprint and relationship to the adjoining closet-door swing are not dimensioned on the floor plan. | High
+
+F-29 | 3/A4.10, 6/A4.10, A2.01A | The nearly flush stone-to-interior-floor transition lacks dimensional tolerances and a movement-joint detail between the exterior concrete-supported surface and interior wood-framed floor. | High
+
+F-30 | A5.01, A5.20, specifications p. 10 | The pool, concrete retaining walls, stone coping and wood decking are shown meeting at tight interfaces without specified construction tolerances, isolation joints or differential-movement allowances. | High
+
+F-31 | A5.01, A5.20 | The removable decking required for pool-cover access has no panel dimensions, support framing, fastening method or lifting arrangement. | Certain
+
+F-32 | A5.01, A5.10, A5.20 | The enclosed pool mechanical area lacks a dimensioned service opening and established equipment-removal route after installation of the surrounding deck and fence. | High
+
+F-33 | A5.01, A5.30, specifications p. 2 | The deck specification expresses a preference for hidden fasteners without defining a compatible fastening system for the edge boards, steps and removable deck sections. | High
+
+F-34 | 1/A5.30 | The tapered deck-edge construction reduces the depth of the framing toward the perimeter without defining the architectural attachment arrangement for the edge board and adjacent decking. | High
+
+F-35 | A5.01, A5.30 | Exterior step lights are located within relatively shallow wood risers without a coordinated fixture recess, weatherproof enclosure or access arrangement. | High
+
+F-36 | A4.12, A3.21, specifications p. 2 | The specified wall-mounted jackshaft garage opener is not coordinated with required side clearances, the Accoya jamb assembly and the adjacent garage wall equipment. | Moderate
+
+F-37 | A2.01B, A6.01 | The garage ceiling chain-hoist mounting point is not dimensioned relative to the overhead garage-door tracks, open-door position and ceiling fixtures. | High
+
+F-38 | A6.01, A4.01 R-1 | Numerous recessed fixtures are shown in insulated sloping roof cavities without defining fixture housings, recess depths or how the specified insulation and air barrier will be maintained around them. | High
+
+F-39 | A3.22, A7.01, specifications pp. 6 and 8 | The concealed lighting beneath stair handrails lacks a profile detail showing fixture recesses, wiring access, termination and future replacement. | High
+
+F-40 | A2.00, A3.01 | The 5′-0″ × 5′-0″ crawl-space access door and exterior ramp are not coordinated with a dimensioned clear approach and equipment-removal path for the equipment shown inside. | Moderate
+
+F-41 | A2.01B, A7.02, specifications pp. 5 and 10 | The laundry-room counter, hanging storage and shelving lack a coordinated dimensioned equipment section establishing clearances for the selected washer, dryer and owner-purchased pull-down rack. | High
+
+F-42 | A4.00, A4.10, A7.01, specifications p. 4 | The extensive tongue-and-groove wood wall and ceiling installations lack details for perimeter expansion, concealed fastening and movement at adjoining gypsum and window-frame surfaces. | High
+
+### G. Completeness and clarity
+
+G-1 | Cover sheet, G0.11, specifications p. 1 | The project address, owner identification and location information are incomplete, preventing the provided documents from functioning as a fully identified contract set. | Certain
+
+G-2 | Specifications p. 1 | The plan-reference field contains a removed placeholder rather than an identifiable drawing-set title, issue date or revision designation. | Certain
+
+G-3 | G0.11 | The planning application number is left blank. | Certain
+
+G-4 | A1.01, specifications p. 2 | The site plan does not distinguish surveyed elevations from assumed grades or identify which proposed elevations require confirmation before construction. | High
+
+G-5 | A1.01, specifications p. 1 | The driveway location is deferred to field verification without dimensioned horizontal alignment, turnaround geometry or construction limits for the specified 420-foot driveway. | High
+
+G-6 | A1.01, specifications p. 1 | The granite driveway edging is specified without a block size, exposed height, foundation, restraint or typical installation detail. | Certain
+
+G-7 | A1.01, specifications p. 1 | The extent of the proposed wisteria excavation, screening and root removal is not defined, and the specification describes the work as desirable rather than establishing a clear bid requirement. | Certain
+
+G-8 | Specifications p. 1 | Additional tree removal is deferred to owner direction without quantities, marked locations or a unit-price mechanism. | Certain
+
+G-9 | A1.01, specifications pp. 1 and 10 | The site fence is indicated graphically without a corresponding fence type, height, gate schedule or construction specification. | Certain
+
+G-10 | A1.01, A2.01A, specifications p. 3 | The backyard patio and east path lack complete dimensions, finish elevations and typical sections distinguishing dry-laid and wet-laid paving construction. | High
+
+G-11 | A2.01A, A3.01, A3.20 | The steel toe guard is identified by its two-inch projection above the paving but lacks thickness, anchorage, finish, joint and termination details. | Certain
+
+G-12 | A2.01A, A3.01, specifications p. 3 | The entry ramp's cable railing lacks a complete construction specification defining its posts, top rail, attachment and relationship to the pool railing system. | High
+
+G-13 | A2.00, A4.01, specifications p. 2 | The sealed crawl-space floor construction is not defined as a complete horizontal assembly, particularly within the lowered storage and equipment area. | Certain
+
+G-14 | A2.00, specifications p. 2 | The foundation drainage specification identifies materials and minimum slope but does not establish the architectural interface at foundation steps, exterior access and discharge conditions. | High
+
+G-15 | A2.03 | The roof plan directs the contractor to verify plumbing vent locations and minimize penetrations without identifying an approved architectural penetration layout or required clearances from visible roof edges and glazing. | High
+
+G-16 | A2.03, A4.01, A4.13 | The connector and porch roofs lack separately defined horizontal assemblies identifying all applicable materials, substrates, membranes and finishes. | Certain
+
+G-17 | A2.03, A3.01–A3.03, specifications p. 4 | Rain-chain locations and gutter discharge points are not fully dimensioned or consistently identified across the roof plan and elevations. | High
+
+G-18 | A4.00, A4.10–A4.13 | The exterior wall details identify metal flashing without specifying metal type, thickness, finish, joint treatment or compatibility with adjacent treated materials. | Certain
+
+G-19 | A4.00, A4.10–A4.13 | Weather barriers and flashing membranes are identified generically without product performance criteria, compatibility requirements or installation standards. | Certain
+
+G-20 | A4.10–A4.13, specifications pp. 2–5 | The exterior opening details lack coordinated sealant and backer-rod requirements at wood, metal, glazing and fiber-cement interfaces. | High
+
+G-21 | A8.01 | The door schedule omits hardware assignments for most entry, passage, privacy, closet and garage communicating doors. | Certain
+
+G-22 | A8.01, specifications pp. 3 and 5 | The entry lock specification does not establish which of the two entry doors receives the specified Level Lock or how the remaining exterior doors are secured. | High
+
+G-23 | A8.01 | The door schedule does not identify individual leaf sizes, operating arrangements or hardware configurations for openings drawn with paired or multiple leaves. | High
+
+G-24 | A8.01, A2.01B | The 4-foot and 6-foot closet openings lack explicit identification of folding, swinging or other operating hardware in the schedule. | High
+
+G-25 | A8.01 | The window schedule provides nominal sizes but omits rough-opening dimensions, operation handing, glazing composition and individual performance classifications. | Certain
+
+G-26 | A8.01, specifications p. 3 | The window schedule and specification do not establish the required insect-screen scope for operable casement windows. | High
+
+G-27 | A8.01, A4.01, specifications pp. 4–5 | The room finish schedule lacks a complete finish legend linking each room to its specific stone, tile, wood or carpet selection and associated installation requirements. | High
+
+G-28 | A8.01, specifications pp. 4–5 | Wall finish designation T-1 is used in Bathroom 11 without being expressly defined as a material designation in the specifications. | Certain
+
+G-29 | A8.01, A7.02 | The finish schedule does not establish tile heights, return extents and termination details for the bathroom walls identified partly through elevation references. | High
+
+G-30 | A4.01, specifications pp. 3–5 | The floor finish requirements omit coordinated movement joints, edge profiles and transition details between wood, limestone, ceramic tile and carpet. | High
+
+G-31 | Specifications p. 4 | The hardwood flooring is identified only as ash hardwood TBD without a final product, grade, width, construction, finish or installation method. | Certain
+
+G-32 | Specifications p. 5 | The master closet carpet is left entirely TBD without a material allowance, backing, cushion or performance specification. | Certain
+
+G-33 | Specifications pp. 2–3 | Accoya stain, lap-siding paint and soffit paint are left TBD without a selection deadline or defined pricing basis. | Certain
+
+G-34 | A4.11, specifications p. 5 | The interior wood trim is specified as either maple or birch, leaving the species unresolved for matching windows, cabinetry and built-ins. | Certain
+
+G-35 | A7.01, A7.02, specifications p. 6 | Cabinet knobs and handles are left TBD without a hardware allowance or minimum quality and finish requirements. | Certain
+
+G-36 | A7.01, A7.02, specifications p. 6 | The cabinet specification does not define case construction, door and drawer construction, interior finishes, hinges, slides or workmanship standards. | Certain
+
+G-37 | A7.01, A7.02, specifications p. 6 | The SS-1 countertop thickness remains TBD despite its effect on cabinetry heights, sink installation, appliance openings and exposed edge construction. | Certain
+
+G-38 | A2.01A, A7.01, specifications p. 7 | The kitchen sink remains TBD despite the drawn double-bowl island installation and the need to coordinate cabinet width and countertop cutouts. | Certain
+
+G-39 | A7.02, specifications p. 7 | Bathroom lavatory basin products and mounting configurations are not clearly specified despite detailed faucet and vanity selections. | High
+
+G-40 | A7.02, specifications p. 7 | Bathroom accessories are left TBD without an accessory schedule, quantities or complete mounting locations. | Certain
+
+G-41 | A2.01A, A2.01B, specifications p. 7 | Floor drains are shown at multiple plumbing and appliance locations, while the specification poses the overflow-drain strategy as an unresolved owner question rather than a defined requirement. | Certain
+
+G-42 | A2.01A, A2.01B, A4.01 | Floor drains outside the dedicated shower assemblies lack corresponding floor-slope, waterproofing and drain-interface details. | High
+
+G-43 | A2.01A, A2.01B | The closet keynote specifies an “18-inch shelf and 12-inch pole” without clarifying whether the pole dimension describes length, offset or another intended condition. | Certain
+
+G-44 | A2.01A, A2.01B, specifications p. 5 | The generic closet keynote establishes a six-foot mounting height, while specialty closet configurations rely on separate elevations and notes without a consolidated shelving and rod schedule. | High
+
+G-45 | A6.01 | Every lighting fixture manufacturer is identified as TBD and the model column is blank, leaving no fixture-specific basis for procurement or equivalency review. | Certain
+
+G-46 | A6.01, specifications p. 8 | The lighting requirements do not establish fixture output, beam distribution, trim finish, wet-location ratings or dimming compatibility for the different architectural applications. | High
+
+G-47 | A6.01, specifications p. 8 | The architectural lighting layout does not distinguish which individual recessed fixtures require sloped-ceiling accommodation despite the specification's separate quantity. | Certain
+
+G-48 | A6.01, specifications p. 8 | The specified two floor receptacles are not clearly located and dimensioned on the architectural plans. | High
+
+G-49 | A2.01A, A2.01B, specifications p. 8 | The additional office and garage counter-height receptacle requirements are not coordinated with a complete architectural counter or workbench layout establishing their mounting conditions. | High
+
+G-50 | A2.02, A3.02, specifications p. 8 | Six south-facing clerestory windows require motorized-blind prewiring, but the architectural opening details do not identify shade pockets, mounting provisions or concealed wiring locations. | High
+
+G-51 | A2.01B, A6.01, specifications p. 9 | The network mounting panels and associated penetrations are specified without dimensioned architectural elevations coordinating their placement with the pantry and office-closet shelving. | High
+
+G-52 | A5.01, A5.10, specifications p. 3 | The cable railing specification defines a cable product but omits a coordinated post, frame, top-rail, finish and anchorage specification. | Certain
+
+G-53 | A5.01, A5.10, A5.20 | The wood fence enclosing the pool mechanical area lacks construction details, material specifications, finish requirements and an identified access-gate assembly. | Certain
+
+G-54 | A5.01, A5.20, specifications p. 10 | The stone pool cap is identified graphically without a material designation, thickness, edge profile, joint pattern or setting-bed specification. | Certain
+
+G-55 | A5.10, A5.20, specifications p. 10 | The contractor is required to finish exposed pool walls without a specified finish material, surface preparation or extent of treatment. | Certain
+
+G-56 | A5.01, A5.20, specifications p. 10 | The pool's technical specifications are deferred until owner and subcontractor selection despite their direct effect on foundation dimensions, deck elevations and retaining-wall coordination. | Certain
+
+G-57 | Specifications p. 10 | The pool purchase and installation responsibilities are divided among owner, builder and subcontractor without a complete scope boundary for supply, setting, coping, enclosure and final acceptance. | High
+
+G-58 | Specifications pp. 10–11 | Well and septic work is described as allowance work, but no allowance amounts or common pricing assumptions are stated in the supplied specifications. | Certain
+
+G-59 | Specifications pp. 1, 6 and 11 | Geothermal heating, garage conditioning, solar installation and optional energy certification remain unresolved without a clearly structured base bid and alternates. | Certain
+
+G-60 | Specifications pp. 6–10 | Several material selections depend on contacts with named suppliers rather than complete written product, installation or allowance information available equally to all bidders. | High
+
+G-61 | Specifications pp. 7–9 | Multiple owner considerations, questions and optional selections remain embedded in the technical requirements without being distinguished from mandatory contract work. | Certain
+
+G-62 | G0.01, A2.01A, A2.01B | The enlarged plans use electrical and equipment symbols, including receptacles, switches and mounting-height annotations, without a complete corresponding architectural symbol legend. | High
+
+G-63 | G0.01, A4.01, A7.01 | The abbreviation SS is defined as stainless steel, but SS-1, SS-2 and SS-3 are used for different stone surface materials without a consolidated drawing legend distinguishing these designations. | High
+
+G-64 | G0.01 | The interior dimensioning standards skip numbered items 4 and 5, suggesting an incomplete or insufficiently edited general-note sequence. | Certain
+
+G-65 | G0.01, specifications p. 4 | References to relites, party walls and common walls are not adapted to the specific detached single-family residence and obscure the intended application of the general requirements. | High
+
+G-66 | A4.01 R-1, A4.10, A4.11 | Roof framing terminology alternates between “TJI wood open web joist,” “roof truss” and “I-joist” without clearly distinguishing the intended product categories at the architectural interfaces. | High
+
+G-67 | A2.00, A2.01B, A4.00 | Exterior wall tags alternate between E1 and E-1, and the use of E-1 SIM at garage-related foundation conditions is not accompanied by a definition of the required variations. | High
+
+G-68 | Specifications pp. 1–11 | The booklet is titled as including allowances but does not provide a consolidated allowance schedule for the numerous unresolved finishes, fixtures and owner selections. | Certain
+
+G-69 | Specifications pp. 1–11 | The supplied specifications do not establish a clear procedure for resolving competing product requirements between schedules, details and written specifications before procurement. | High
+
+G-70 | Specifications p. 11 | The general coordination requirement directs the contractor to provide access to other contractors without identifying the complete list of separately contracted work, expected sequencing or responsibility for associated temporary and permanent construction. | High
+
+## Step 3 — Overall Assessment
+
+The Bonfire House bid set communicates the architectural design effectively, but its level of technical coordination is insufficient for reliable fixed-price bidding and construction without substantial clarification. The three greatest areas of concern are **life safety and code compliance**, particularly garage separation, sleeping-room egress and pool barriers; **building-envelope performance**, especially the continuous insulation, low-slope roofing, custom window installations and below-grade moisture protection; and **drawing-to-specification coordination**, including conflicting products, assembly dimensions, finish assignments and unresolved procurement responsibilities. Several discrepancies affect fabrication and material purchasing directly, making them likely sources of change orders rather than routine field clarifications. A coordinated architectural addendum should resolve the safety-critical conditions, establish definitive assembly and product requirements, correct the schedules and dimension chains, and define the outstanding allowances before construction pricing is finalized.

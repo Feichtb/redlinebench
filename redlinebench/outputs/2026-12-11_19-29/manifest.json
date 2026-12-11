@@ -1,0 +1,28 @@
+{
+  "prompt_file": "review.txt",
+  "prompt_version": "v1",
+  "drawings_pdf": "211020 Bonfire House_Architectural_current.pdf",
+  "specs_pdf": "211020 Bonfire House_Specifications_current.pdf",
+  "run_timestamp": "2026-12-11T19:34:42.647551+00:00",
+  "run_directory": "C:\\dev\\arch_documentation_benchmark\\redlinebench\\outputs\\2026-12-11_19-29",
+  "models_run": [
+    "gpt-6.3-astra"
+  ],
+  "results": [
+    {
+      "model_name": "gpt-6.3-astra",
+      "model_version": "gpt-6.3-astra",
+      "run_number": 1,
+      "timestamp_start": "2026-12-11T19:29:35.321347+00:00",
+      "timestamp_end": "2026-12-11T19:34:42.643550+00:00",
+      "latency_seconds": 307.33,
+      "input_tokens": 287584,
+      "output_tokens": 18824,
+      "thinking_tokens": 4275,
+      "cost_usd": 5.730784,
+      "temperature": null,
+      "error": null
+    }
+  ],
+  "errors": []
+}

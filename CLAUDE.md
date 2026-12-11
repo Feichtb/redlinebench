@@ -64,6 +64,7 @@ Neutral findings (debatable, out-of-scope, or judgment calls listed in the answe
 <!-- REDLINEBENCH:RESULTS_TABLE:START -->
 | Model | Net Score | % of max (55) | Cost / run |
 |-------|----------:|------------:|------------|
+| GPT-6.3 Astra (n=3, range 40.0–42.0) | 40.67 | 73.9% | $5.79 |
 | Claude Opus 5.5 (n=3, range 35.5–41.0) | 37.83 | 68.8% | $1.96 |
 | Claude Fable 5.2 (n=3, range 36.0–40.5) | 37.67 | 68.5% | $4.20 |
 | GPT-6.2 Astra (n=3, range 35.0–39.5) | 37.67 | 68.5% | $5.50 |
@@ -108,7 +109,7 @@ Neutral findings (debatable, out-of-scope, or judgment calls listed in the answe
 5. **JSON-LD count** — bump the model count in the `<script type="application/ld+json">` `description` near the top of `results/index.html`.
 6. Commit `results/dataset/data.json`, `results/dataset/data/*`, the synced doc changes, and the new `redlinebench/outputs/` folder together.
 
-Everything else — leaderboard ranks/mean-range display, "Models evaluated" stat, bar chart (top-8 `slice`), cost/accuracy scatter, and the reliability heatmap — is JS-driven off `results/dataset/data.json` and re-renders automatically. No build step for the site itself; `build_data.py` is the only thing you run by hand.
+Everything else — leaderboard ranks/mean-range display, "Models evaluated" stat, per-category top-8 meter lists, cost/accuracy scatter (top 8 labeled), and the reliability heatmap — is JS-driven off `results/dataset/data.json` and re-renders automatically. No build step for the site itself; `build_data.py` is the only thing you run by hand.
 
 ## File Index
 
@@ -185,6 +186,7 @@ python runner.py --prompt my_custom_prompt.txt
 | `gemini-3-flash-preview` | Google | Dynamic thinking budget (`-1`) |
 | `gpt-6-astra` | OpenAI | Reasoning model; `reasoning_effort: high`, no temperature |
 | `gpt-6.2-astra` | OpenAI | Reasoning model; `reasoning_effort: high`, no temperature |
+| `gpt-6.3-astra` | OpenAI | Reasoning model; `reasoning_effort: high`, no temperature |
 | `gpt-6.1-sol` | OpenAI | Reasoning model; `reasoning_effort: high`, no temperature |
 | `gpt-5.6-sol` | OpenAI | Reasoning model (no temperature) |
 | `gpt-5.5` | OpenAI | Reasoning model; `reasoning_effort: xhigh`, no temperature |

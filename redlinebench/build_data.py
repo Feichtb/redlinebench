@@ -101,6 +101,9 @@ MODEL_DISPLAY_OVERRIDES: dict[str, dict[str, str]] = {
     # other notes here use) from every other model; nearest is Grok 4.7. L*=46,
     # so it holds on both the light and dark backgrounds.
     "gpt-6.2-astra":                  {"label": "GPT-6.2 Astra",     "provider": "OpenAI",    "color": "#3d5afe"},
+    # Deep violet, continuing Astra's drift from blue. Clears dE 33 (CIE76)
+    # from every other model; nearest is GPT-6.2 Astra. L*=40.
+    "gpt-6.3-astra":                  {"label": "GPT-6.3 Astra",     "provider": "OpenAI",    "color": "#651fff"},
     "gpt-6-astra":                    {"label": "GPT-6 Astra",       "provider": "OpenAI",    "color": "#1f8ac0"},
     "gpt-5.6-sol":                    {"label": "GPT-5.6 Sol",       "provider": "OpenAI",    "color": "#2a62b0"},
     "gpt-5.5":                        {"label": "GPT-5.5",           "provider": "OpenAI",    "color": "#0d3a7a"},
@@ -172,6 +175,7 @@ RELEASE_DATES: dict[str, tuple[str, str]] = {
     "gemini-4-argon":                ("2026-10-13", ""),
     "claude-fable-5-2":              ("2026-11-09", ""),
     "gpt-6.2-astra":                 ("2026-11-17", "API release"),
+    "gpt-6.3-astra":                 ("2026-12-11", "API release"),
 }
 
 # Generated once (2026-07-05); must stay constant across regenerations to

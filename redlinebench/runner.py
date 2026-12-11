@@ -207,6 +207,15 @@ MODEL_CONFIG: dict[str, dict[str, Any]] = {
         "no_temperature": True,      # reasoning model; rejects temperature param
         # No max_tokens — uncapped output (policy: new models get no cap).
     },
+    # GPT-6.3 Astra (API release 2026-12-11). Config mirrors gpt-6.2-astra so
+    # successive Astra releases stay a controlled comparison. ID verified
+    # against the live models list on 2026-12-11.
+    "gpt-6.3-astra": {
+        "provider": "openai",
+        "reasoning_effort": "high",
+        "no_temperature": True,      # reasoning model; rejects temperature param
+        # No max_tokens — uncapped output (policy: new models get no cap).
+    },
     # GPT-6.1 Sol (released 2026-09-29). Config mirrors gpt-6-astra so the two
     # GPT-6 models are a controlled comparison. ID and effort="high" verified
     # against the live Responses API on 2026-10-26.
@@ -327,6 +336,8 @@ PRICING: dict[str, tuple[float, float]] = {
     # Launch-day rate (2026-11-17), confirmed from OpenAI's pricing table.
     # Long-context tier: see LONG_CONTEXT_PRICING.
     "gpt-6.2-astra":                      (8.00 / 1_000_000,  40.00 / 1_000_000),
+    # Launch-day rate (2026-12-11), unchanged from 6.2 per launch coverage.
+    "gpt-6.3-astra":                      (8.00 / 1_000_000,  40.00 / 1_000_000),
     "gpt-6.1-sol":                        (2.00 / 1_000_000,  10.00 / 1_000_000),
     # Introductory rate, valid through 2026-11-30 (4/20 thereafter). This is
     # what the run actually costs today, so it is the rate we record.
@@ -412,6 +423,7 @@ class _StreamProgress:
 # cached/cache-write counts are kept in each _raw.json usage block.
 LONG_CONTEXT_THRESHOLD = 272_000
 LONG_CONTEXT_PRICING: dict[str, tuple[float, float]] = {
+    "gpt-6.3-astra":                      (16.00 / 1_000_000,  60.00 / 1_000_000),
     "gpt-6.2-astra":                      (16.00 / 1_000_000,  60.00 / 1_000_000),
     "gpt-6-astra":                        (20.00 / 1_000_000,  75.00 / 1_000_000),
     "gpt-6.1-sol":                        (4.00 / 1_000_000,   15.00 / 1_000_000),
