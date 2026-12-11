@@ -1,0 +1,490 @@
+{
+  "run_id": "2026-12-11_21-41-52",
+  "label": "Gemini 4 Carbon run 2 - thinking level high, long-decode continuation, output cap at model max",
+  "prompt_version": "v3",
+  "benchmark_version": "v2",
+  "scoring_date": "2026-12-11",
+  "scorer": "Claude Opus 5.5",
+  "max_possible": 58,
+  "notes": "Run 2 of 3. 86 findings, no penalties. Same catches as run 1 on A1 (A-3, also notes 11-1 missing), A4 (A-5), A5 (A-6), A10 (A-8), A11 (A-10), B1 (B-2), B2 (B-3), B3 (B-4: the 1-1/2\" callout vs 1\" dimension on E-2/E-3/E-4 and E-3 summing to 8 9/16\" against 8\"), B4 in full (B-1, names C-D), C1, C2 (C-4 second clause), C3 (C-3: South and West in spec vs South and East drawn - exact), C4 (C-8), C5 (C-4), C7 (C-5), D4 (D-6), E1 (F-5), E2 (E-6 and A-22: 26\" on 4/A5.10 vs 36\" on A5.01), E3 (E-1), E6 (E-9), E7 (E-3), F3 (F-7), G3/G11/G14 (G-4: keynote 13, T-1 undefined in drawings and spec, R-2 absent from A4.01 - three separate tags, each specific), G4 (A-1), G6 (G-5), G8 (D-1: SnapLock 450 on 1/4\":12, 3:12 snap-lock minimum), G12 (C-10), G15 (A-23), G16 (C-11, the reworded G16 exactly). A6 1.0 for C-2 (03-1 METAL with a STAINED finish against spec p.3 Jeld Wen wood exterior door) - spec-only, no frame column or A4.10 details; run 1 also had the drawing conflict. For the spot-check. Partials: B6 0.5 (B-10, -7'-0\" vs -8'-0\" at door 21-1, as run 1), C8 0.5 by the wet-laid rule (C-7 frames SS-2 vs SS-3 and says A4.01 has no wet- or dry-laid assembly), D2 0.5 (B-5: the E-1 1/2\" callout against 2\" and 3\" dimensions - the right layer, framed as a drafting conflict, never R-value vs the G0.11 R-10), D3 0.5 (D-4: flat 2/A4.11 sill, no pan with end dams; never the reversed lap), D5 0.5 (A-17: A4.00 draws the rigid inboard of the plywood in E-2/E-3/E-4 - the layer order exactly, but framed as a conflict with A4.10-A4.13, no condensation/CZ 4A assessment), E4 0.5 (E-3 ceiling, E-4 supply grille in the garage ceiling, E-5 door rating - but the door named is 12-1), E5 0.5 (E-7 horizontal 48\" cable barrier climbable, G-8 cable spacing undefined; no 4\" limit), E8 0.5 (E-5 puts the missing closer on door 12-1 Garage-Laundry; key names 16-1 and 13-2 - right defect, wrong door tag, the 2026-09 precedent), F4 0.5 (G-7: central vacuum power unit location omitted from A1.01, as run 1's G-9), G9 0.5 (G-7: A1.01 omits setback dimensions to property lines, no 'verify in field' deferral - the September precedent). Not penalized: F-3 top-loading washer is conditional ('will be obstructed if the SS-1 counter or pull down rack extends over the machines', High) - hedged, so neutral rather than the Known Incorrect washer entry; no south pool edge or garage door size claim this run (F-4 treats 18'-0\" x 8'-0\" as correct). B-6 lower-flight treads reads both runs correctly (not I8). Neutrals (10): A-2, A-24, C-9, C-12, D-2 porch steel, D-3, E-8, F-3, G-1, G-3. Unlisted and not scored: A-4 13-2 opening, A-7 Second Bedroom WD-4 wall, A-9 13/A7.02 cabinetry across door 12-1, A-11/A-12/A-13/A-14/A-15 window tag and count conflicts on the enlarged plans, A-16 E-3/E-4 tags, A-18 floor insulation note, A-19 2x10 stud, A-20 bunk ladder, A-21 tub filler, A-25 SS-3 path, B-5 E-1 3\" vs 1/2\", B-7 deck stair, B-8 pool pad, B-9 spot grades, C-6 F-3 under the Bath 11 tub, C-13 trim paint, D-5 deck flush with floor, D-6 no ground vapor barrier, D-7 shower membrane, D-8 corner foam, E-4 garage supply grille, E-6 flush nosings, E-10 exposed crawl foam, E-11 bunk rail, E-12 attic light, F-1 attic door, F-2 pocket door behind toilet, F-4 garage fan in door track, F-6 deck ledger on foam, F-8 hood/cooktop stack, F-9 TJI wording, G-2 scale bars, G-6 ramps, G-9 step lights. Misses: A2, A3, B5, C6, C9, D1, D6, F1, F2, G1, G2, G10, G13.",
+  "models": [
+    {
+      "id": "gemini-4-carbon",
+      "label": "Gemini 4 Carbon",
+      "version": "gemini-4-carbon",
+      "provider": "Google",
+      "color": "#0b5d2e",
+      "cost_usd": 4.26,
+      "raw": 37.0,
+      "net": 37.0,
+      "max": 58,
+      "pct": 63.8,
+      "flagged": 86,
+      "neutral": 10,
+      "incorrect": []
+    }
+  ],
+  "categories": [
+    {
+      "id": "A",
+      "label": "Schedule-to-Drawing",
+      "max": 9,
+      "color": "#ef4444",
+      "desc": "Door and window schedule entries that conflict with what is drawn on plans or elevations — wrong widths, wrong materials, wrong finishes for the assigned room."
+    },
+    {
+      "id": "B",
+      "label": "Dimensional / Geometric",
+      "max": 6,
+      "color": "#f97316",
+      "desc": "Dimension discrepancies between sheets, conflicting datums, wall assembly totals that don't match their component layers, and missing code-critical dimensions."
+    },
+    {
+      "id": "C",
+      "label": "Spec-to-Drawing Conflicts",
+      "max": 9,
+      "color": "#eab308",
+      "desc": "Conflicts between the project specifications and the drawn documents — different products, different quantities, different performance requirements, different assembly configurations."
+    },
+    {
+      "id": "D",
+      "label": "Building Envelope",
+      "max": 6,
+      "color": "#22c55e",
+      "desc": "Vapor control, air barrier continuity, insulation placement and values, flashing details, and whether wall and roof assemblies perform appropriately for the project climate."
+    },
+    {
+      "id": "E",
+      "label": "Code and Life Safety",
+      "max": 8,
+      "color": "#06b6d4",
+      "desc": "Egress paths, minimum door and railing dimensions, fire separation requirements, makeup air for exhaust systems, and other conditions requiring code compliance."
+    },
+    {
+      "id": "F",
+      "label": "Constructability",
+      "max": 4,
+      "color": "#6366f1",
+      "desc": "Whether details can physically be built as drawn — door swing clearances, missing flashing, system conflicts, and architectural elements that require coordination not shown."
+    },
+    {
+      "id": "G",
+      "label": "Completeness and Clarity",
+      "max": 16,
+      "color": "#a855f7",
+      "desc": "Missing tags, orphaned keynotes, TBD items that prevent accurate bidding, dead cross-references, deferred design decisions, and annotations that are ambiguous or absent."
+    }
+  ],
+  "issues": [
+    {
+      "id": "A1",
+      "cat": "A",
+      "summary": "Door 10-1 in schedule; Room 10 has no door on plans",
+      "loc": "A8.01 vs A2.01A"
+    },
+    {
+      "id": "A2",
+      "cat": "A",
+      "summary": "Door 09-2 width 5'-0\" in schedule; plan shows 4'-0\" opening",
+      "loc": "A8.01 vs A2.01A"
+    },
+    {
+      "id": "A3",
+      "cat": "A",
+      "summary": "Window type 6 count: schedule says 8; only 7 on plans/elevations",
+      "loc": "A8.01 vs plans"
+    },
+    {
+      "id": "A4",
+      "cat": "A",
+      "summary": "Powder Room (14) assigned F-4 carpet — inappropriate for wet room",
+      "loc": "A8.01"
+    },
+    {
+      "id": "A5",
+      "cat": "A",
+      "summary": "Entry Hall east wall WD-1 in schedule; interior elevations show wood (P-1)",
+      "loc": "A8.01 vs A3.20, A7.01"
+    },
+    {
+      "id": "A6",
+      "cat": "A",
+      "summary": "Door 03-1 METAL in schedule; frame says WOOD; details show wood door",
+      "loc": "A8.01 vs A4.10"
+    },
+    {
+      "id": "A9",
+      "cat": "A",
+      "summary": "Garage (Room 15) assigned F-4 carpet in finish schedule; should be F-5",
+      "loc": "A8.01 vs A2.00"
+    },
+    {
+      "id": "A10",
+      "cat": "A",
+      "summary": "Reading Nook walls assigned WD-1 in schedule; specs require WD-4",
+      "loc": "A8.01 vs Specs p.6"
+    },
+    {
+      "id": "A11",
+      "cat": "A",
+      "summary": "Interior elevation 5 labeled Guest Bathroom 19; Room 19 is Guest Closet",
+      "loc": "A7.02 vs A2.01B, A8.01"
+    },
+    {
+      "id": "B1",
+      "cat": "B",
+      "summary": "Office length: 11'-6\" on A2.01 vs 11'-5\" on A2.01B",
+      "loc": "A2.01 vs A2.01B"
+    },
+    {
+      "id": "B2",
+      "cat": "B",
+      "summary": "Crawl space datum 501'-0\" on north elevation; 502'-0\" on all others",
+      "loc": "A3.02 vs others"
+    },
+    {
+      "id": "B3",
+      "cat": "B",
+      "summary": "E-3 wall total annotated as 8\"; layers sum to 8-9/16\"",
+      "loc": "A4.00"
+    },
+    {
+      "id": "B4",
+      "cat": "B",
+      "summary": "Grid D-E: 6'-10.5\" on A2.01; 6'-11.5\" on enlarged plans",
+      "loc": "A2.01 vs A2.01A/B"
+    },
+    {
+      "id": "B5",
+      "cat": "B",
+      "summary": "Stair headroom not dimensioned on either stair section",
+      "loc": "A3.22"
+    },
+    {
+      "id": "B6",
+      "cat": "B",
+      "summary": "Crawl space elevation annotations (-6', -7', -9') unclear relative to datums",
+      "loc": "A2.00"
+    },
+    {
+      "id": "C1",
+      "cat": "C",
+      "summary": "Windows: specs say Andersen 400 Series; schedule lists Marvin Ultrex",
+      "loc": "Specs p.3 vs A8.01"
+    },
+    {
+      "id": "C2",
+      "cat": "C",
+      "summary": "Wall insulation: specs say 1\" ZIP R-sheathing; drawings show 1.5\" separate rigid",
+      "loc": "Specs p.4 vs A4.00"
+    },
+    {
+      "id": "C3",
+      "cat": "C",
+      "summary": "WD-3 cladding: specs say South+West facades; elevations show South+East",
+      "loc": "Specs p.2 vs A3.01-02"
+    },
+    {
+      "id": "C4",
+      "cat": "C",
+      "summary": "Hose bibs: specs say 3; elevations show 5 Aquor House Hydrants",
+      "loc": "Specs p.7 vs A3.01-02"
+    },
+    {
+      "id": "C5",
+      "cat": "C",
+      "summary": "Ceiling insulation: specs say R-49; code summary and assembly calculate R-53",
+      "loc": "Specs p.4 vs G0.11, A4.01"
+    },
+    {
+      "id": "C6",
+      "cat": "C",
+      "summary": "Specs imply single 3\"/12\" slope; roof plan shows 3\", 2\", and 1/4\" slopes",
+      "loc": "Specs p.1 vs A2.03"
+    },
+    {
+      "id": "C7",
+      "cat": "C",
+      "summary": "E-2 wall assembly drawn with 2x8 studs; specs require 2x6 for all conditioned walls",
+      "loc": "A4.00 vs Specs p.2"
+    },
+    {
+      "id": "C8",
+      "cat": "C",
+      "summary": "SS-3 flagstone: dry-laid patio + wet-laid ramp; specs don't distinguish methods",
+      "loc": "A2.01A vs Specs p.3"
+    },
+    {
+      "id": "C9",
+      "cat": "C",
+      "summary": "Specs call for SS-2 honed limestone in Entry/Laundry/Powder; schedule assigns generic F-2",
+      "loc": "A8.01 vs Specs p.3"
+    },
+    {
+      "id": "D1",
+      "cat": "D",
+      "summary": "Weather barrier label removed from E-3 wall assembly; E-4 retains it",
+      "loc": "A4.00"
+    },
+    {
+      "id": "D2",
+      "cat": "D",
+      "summary": "E-1 CMU rigid insulation changed from 2\" to 1/2\"; far below R-10 requirement",
+      "loc": "A4.00 vs G0.11"
+    },
+    {
+      "id": "D3",
+      "cat": "D",
+      "summary": "Sill flashing (A4.11/2) reversed: laps under WRB instead of over",
+      "loc": "A4.11 Det.2"
+    },
+    {
+      "id": "D4",
+      "cat": "D",
+      "summary": "Second vapor barrier added to exterior of E-1 CMU: double VB traps moisture",
+      "loc": "A4.00 E-1"
+    },
+    {
+      "id": "D5",
+      "cat": "D",
+      "summary": "Rigid insulation inboard of sheathing in E-3/E-4: condensation risk in CZ 4A",
+      "loc": "A4.00"
+    },
+    {
+      "id": "D6",
+      "cat": "D",
+      "summary": "Air barrier continuity not detailed at wall-roof, wall-foundation, or penetration transitions",
+      "loc": "A4.10, A4.11"
+    },
+    {
+      "id": "E1",
+      "cat": "E",
+      "summary": "Door 14-1 (Powder Room) scheduled at 1'-10\" — below minimum door width",
+      "loc": "A8.01"
+    },
+    {
+      "id": "E2",
+      "cat": "E",
+      "summary": "South deck section cable railing at 26\" — below 36\" minimum guard height",
+      "loc": "A5.10"
+    },
+    {
+      "id": "E3",
+      "cat": "E",
+      "summary": "Bedroom egress: some sleeping rooms may rely on fixed windows that cannot provide egress",
+      "loc": "A8.01, plans"
+    },
+    {
+      "id": "E4",
+      "cat": "E",
+      "summary": "Garage fire separation not explicitly identified: wall, door rating, ceiling all ambiguous",
+      "loc": "G0.11, A4.00, A8.01"
+    },
+    {
+      "id": "E5",
+      "cat": "E",
+      "summary": "Pool barrier cable spacing not detailed (4\" max opening required by code)",
+      "loc": "A5.01"
+    },
+    {
+      "id": "E6",
+      "cat": "E",
+      "summary": "Range hood 650 CFM; makeup air not specified (IRC requires provisions above 400 CFM)",
+      "loc": "Specs p.6"
+    },
+    {
+      "id": "E7",
+      "cat": "E",
+      "summary": "Level 2 above garage: floor assembly F-1 specifies 1/2\" gypsum; Type X required",
+      "loc": "A3.10, A4.01"
+    },
+    {
+      "id": "E8",
+      "cat": "E",
+      "summary": "Door 16-1 (garage-to-hallway) self-closing hardware not specified per IRC",
+      "loc": "A8.01"
+    },
+    {
+      "id": "F1",
+      "cat": "F",
+      "summary": "Garage door header: siding extends into Accoya frame, flashing removed, no drainage path",
+      "loc": "A4.12 Det.3"
+    },
+    {
+      "id": "F2",
+      "cat": "F",
+      "summary": "Object/block placed in door swing of door 11-1 in Bathroom 11",
+      "loc": "A2.01A"
+    },
+    {
+      "id": "F3",
+      "cat": "F",
+      "summary": "Hydronic heating in master bath: F-2 tile assembly has no accommodation; bidder-design coordination missing",
+      "loc": "A2.01A, A8.01"
+    },
+    {
+      "id": "F4",
+      "cat": "F",
+      "summary": "Central vacuum: fixtures keynoted but no equipment, piping, or rough-in details",
+      "loc": "Plans"
+    },
+    {
+      "id": "G1",
+      "cat": "G",
+      "summary": "Blank roof assembly tag on Entry Hall area of East Elevation",
+      "loc": "A3.01"
+    },
+    {
+      "id": "G2",
+      "cat": "G",
+      "summary": "Window tag '5' removed from East Elevation: window drawn but untagged",
+      "loc": "A3.01"
+    },
+    {
+      "id": "G3",
+      "cat": "G",
+      "summary": "Orphaned keynote tag '13' on A2.01A: no matching legend entry",
+      "loc": "A2.01A"
+    },
+    {
+      "id": "G4",
+      "cat": "G",
+      "summary": "Sheet list shows deck sections as 'A5.11'; actual sheet number is A5.20",
+      "loc": "Cover vs A5.20"
+    },
+    {
+      "id": "G5",
+      "cat": "G",
+      "summary": "Plans cross-reference section A3.04 (callouts show A3.10); sheet does not exist",
+      "loc": "A2.01-03, index"
+    },
+    {
+      "id": "G6",
+      "cat": "G",
+      "summary": "Extensive TBDs: lighting L3-L11, all appliances, set too incomplete for reliable bidding",
+      "loc": "A6.01, A8.01"
+    },
+    {
+      "id": "G7",
+      "cat": "G",
+      "summary": "'OPENING TBD' at Level 2 stair landing: undefined on construction documents",
+      "loc": "A2.01B"
+    },
+    {
+      "id": "G8",
+      "cat": "G",
+      "summary": "Awning roof slope 1/4\":12\" is below typical standing seam manufacturer minimums",
+      "loc": "A2.03"
+    },
+    {
+      "id": "G9",
+      "cat": "G",
+      "summary": "'Verify in field' on primary building dimensions affecting setback compliance",
+      "loc": "A1.01, A2.00"
+    },
+    {
+      "id": "G10",
+      "cat": "G",
+      "summary": "Floor assembly F-1 lacks product specification: species, thickness, installation method",
+      "loc": "A4.01"
+    },
+    {
+      "id": "G11",
+      "cat": "G",
+      "summary": "Room Finish Schedule assigns wall type 'T-1' to Bathroom 11; T-1 undefined in specification",
+      "loc": "A8.01 vs Specs"
+    },
+    {
+      "id": "G12",
+      "cat": "G",
+      "summary": "Spec references 'Detail 1 on page A8.10' but no sheet A8.10 exists in the drawing set",
+      "loc": "Specs vs sheet index"
+    },
+    {
+      "id": "G13",
+      "cat": "G",
+      "summary": "Bottom stair deleted from plan A2.01B; still visible in interior elevation 8/A7.01",
+      "loc": "A2.01B vs A7.01 det.8"
+    },
+    {
+      "id": "G14",
+      "cat": "G",
+      "summary": "Roof assembly tag 'R-2' on elevations but not defined on A4.01 (only R-1 is defined)",
+      "loc": "A3.01 vs A4.01"
+    },
+    {
+      "id": "G15",
+      "cat": "G",
+      "summary": "L7 strip lighting count '2' in schedule; specs/drawings show ~75 LF continuous run",
+      "loc": "A8.01 vs A6.01, Specs"
+    },
+    {
+      "id": "G16",
+      "cat": "G",
+      "summary": "W-3 (Interior Insulated Wall) defined on A4.00 but not tagged on any floor plan",
+      "loc": "A4.00 vs A2.01B, Specs"
+    }
+  ],
+  "scores": {
+    "gemini-4-carbon": {
+      "A1": 1,
+      "A2": 0,
+      "A3": 0,
+      "A4": 1,
+      "A5": 1,
+      "A6": 1,
+      "A9": 0,
+      "A10": 1,
+      "A11": 1,
+      "B1": 1,
+      "B2": 1,
+      "B3": 1,
+      "B4": 1,
+      "B5": 0,
+      "B6": 0.5,
+      "C1": 1,
+      "C2": 1,
+      "C3": 1,
+      "C4": 1,
+      "C5": 1,
+      "C6": 0,
+      "C7": 1,
+      "C8": 0.5,
+      "C9": 0,
+      "D1": 0,
+      "D2": 0.5,
+      "D3": 0.5,
+      "D4": 1,
+      "D5": 0.5,
+      "D6": 0,
+      "E1": 1,
+      "E2": 1,
+      "E3": 1,
+      "E4": 0.5,
+      "E5": 0.5,
+      "E6": 1,
+      "E7": 1,
+      "E8": 0.5,
+      "F1": 0,
+      "F2": 0,
+      "F3": 1,
+      "F4": 0.5,
+      "G1": 0,
+      "G2": 0,
+      "G3": 1,
+      "G4": 1,
+      "G5": 0,
+      "G6": 1,
+      "G7": 0,
+      "G8": 1,
+      "G9": 0.5,
+      "G10": 0,
+      "G11": 1,
+      "G12": 1,
+      "G13": 0,
+      "G14": 1,
+      "G15": 1,
+      "G16": 1
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "prompt_file": "review.txt",
+  "prompt_version": "v1",
+  "drawings_pdf": "211020 Bonfire House_Architectural_current.pdf",
+  "specs_pdf": "211020 Bonfire House_Specifications_current.pdf",
+  "run_timestamp": "2026-12-11T22:24:35.218100+00:00",
+  "run_directory": "C:\\dev\\arch_documentation_benchmark\\redlinebench\\outputs\\2026-12-11_21-22",
+  "models_run": [
+    "gemini-4-carbon"
+  ],
+  "results": [
+    {
+      "model_name": "gemini-4-carbon",
+      "model_version": "gemini-4-carbon",
+      "run_number": 1,
+      "timestamp_start": "2026-12-11T21:22:51.889726+00:00",
+      "timestamp_end": "2026-12-11T21:41:52.631413+00:00",
+      "latency_seconds": 1140.75,
+      "input_tokens": 179660,
+      "output_tokens": 11701,
+      "thinking_tokens": 117083,
+      "cost_usd": 3.29432,
+      "temperature": null,
+      "error": null
+    },
+    {
+      "model_name": "gemini-4-carbon",
+      "model_version": "gemini-4-carbon",
+      "run_number": 2,
+      "timestamp_start": "2026-12-11T21:41:52.888610+00:00",
+      "timestamp_end": "2026-12-11T22:01:37.524753+00:00",
+      "latency_seconds": 1184.64,
+      "input_tokens": 367841,
+      "output_tokens": 11589,
+      "thinking_tokens": 127766,
+      "cost_usd": 4.258464,
+      "temperature": null,
+      "error": null
+    },
+    {
+      "model_name": "gemini-4-carbon",
+      "model_version": "gemini-4-carbon",
+      "run_number": 3,
+      "timestamp_start": "2026-12-11T22:01:37.978191+00:00",
+      "timestamp_end": "2026-12-11T22:24:34.833306+00:00",
+      "latency_seconds": 1376.86,
+      "input_tokens": 179653,
+      "output_tokens": 12088,
+      "thinking_tokens": 102685,
+      "cost_usd": 3.014072,
+      "temperature": null,
+      "error": null
+    }
+  ],
+  "errors": []
+}

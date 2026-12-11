@@ -79,3 +79,6 @@ run_id,date,model_id,label,provider,model_version,prompt_version,benchmark_versi
 2026-12-11_19-27,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.85,42.0,42.0,76.4,312,61,Claude Opus 5.5,2026-12-11
 2026-12-11_19-28,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.79,41.0,40.0,72.7,254,47,Claude Opus 5.5,2026-12-11
 2026-12-11_19-29,2026-12-11,gpt-6.3-astra,GPT-6.3 Astra,OpenAI,gpt-6.3-astra,v3,v2,,5.73,40.0,40.0,72.7,275,54,Claude Opus 5.5,2026-12-11
+2026-12-11_21-22-51,2026-12-11,gemini-4-carbon,Gemini 4 Carbon,Google,gemini-4-carbon,v3,v2,,3.29,39.0,37.0,67.3,93,18,Claude Opus 5.5,2026-12-11
+2026-12-11_21-41-52,2026-12-11,gemini-4-carbon,Gemini 4 Carbon,Google,gemini-4-carbon,v3,v2,,4.26,37.0,37.0,67.3,86,10,Claude Opus 5.5,2026-12-11
+2026-12-11_22-01-37,2026-12-11,gemini-4-carbon,Gemini 4 Carbon,Google,gemini-4-carbon,v3,v2,,3.01,36.5,34.5,62.7,92,17,Claude Opus 5.5,2026-12-11

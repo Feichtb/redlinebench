@@ -59,7 +59,7 @@ Neutral findings (debatable, out-of-scope, or judgment calls listed in the answe
 
 **Source of truth: `redlinebench/outputs/*/scores.json`.** `results/dataset/data.json` (fetched by the site), `results/dataset/data/*` (the HF export), and the table below are all generated from those files by `python redlinebench/build_data.py` — **never hand-edit the table between the markers**, it's overwritten every time `build_data.py` runs. If it disagrees with `results/dataset/data.json`, regenerate; don't manually reconcile.
 
-33 models scored against the 55-issue answer key (mean net score across all runs; `n` shown only where >1):
+35 models scored against the 55-issue answer key (mean net score across all runs; `n` shown only where >1):
 
 <!-- REDLINEBENCH:RESULTS_TABLE:START -->
 | Model | Net Score | % of max (55) | Cost / run |
@@ -68,6 +68,7 @@ Neutral findings (debatable, out-of-scope, or judgment calls listed in the answe
 | Claude Opus 5.5 (n=3, range 35.5–41.0) | 37.83 | 68.8% | $1.96 |
 | Claude Fable 5.2 (n=3, range 36.0–40.5) | 37.67 | 68.5% | $4.20 |
 | GPT-6.2 Astra (n=3, range 35.0–39.5) | 37.67 | 68.5% | $5.50 |
+| Gemini 4 Carbon (n=3, range 34.5–37.0) | 36.17 | 65.8% | $3.52 |
 | GPT-6 Astra (n=3, range 33.5–37.5) | 36.0 | 65.5% | $7.85 |
 | Claude Opus 5 (n=3, range 33.5–35.0) | 34.5 | 62.7% | $2.14 |
 | Claude Fable 5.1 (n=3, range 34.0–34.5) | 34.33 | 62.4% | $4.42 |
@@ -181,6 +182,7 @@ python runner.py --prompt my_custom_prompt.txt
 | `claude-sonnet-4-0` | Anthropic | Extended thinking (`budget_tokens`, legacy `enabled` type) |
 | `claude-opus-4-5-20251101` | Anthropic | Extended thinking (`budget_tokens`, legacy `enabled` type) |
 | `claude-sonnet-4-5-20250929` | Anthropic | Extended thinking (`budget_tokens`, legacy `enabled` type) |
+| `gemini-4-carbon` | Google | Thinking level `high` |
 | `gemini-4-argon` | Google | Thinking level `high` |
 | `gemini-3.1-pro-preview` | Google | Dynamic thinking budget (`-1`) |
 | `gemini-3-flash-preview` | Google | Dynamic thinking budget (`-1`) |
@@ -222,6 +224,7 @@ redlinebench/outputs/YYYY-MM-DD_HH-MM/
 
 - **Claude uses streaming** — required by the Anthropic SDK for large requests (big PDFs + extended thinking). This is handled automatically.
 - **gpt-5-mini and gpt-5.4-pro** are reasoning models and reject the `temperature` parameter. Flag `no_temperature: True` in their config entries.
+- **Gemini 4 Carbon needs long-decode continuation** (2026-12-11) — its answers arrive in 65,536-token hops, and SDKs older than google-genai 2.30.1 stop after the first hop with `finish_reason: CONTINUATION` and an empty answer (two failed batches, `outputs/2026-12-11_19-53` and `_20-10`). The system Python is pinned at 1.66.0 and `C:\Python312\Scripts` isn't writable without admin, so run Gemini from the project venv: `.venv/Scripts/python runner.py --models gemini-4-carbon`. A 3-run batch takes about an hour.
 - **Gemini model IDs** must be verified against the live API — use `gemini-3-flash-preview` and `gemini-3.1-pro-preview`, not the shorter names.
 - **Outputs are permanent research data** — never delete the `outputs/` folder between runs.
 - **`manifest.json`'s `temperature`** is `null` for models/providers that reject the parameter (reasoning models) — this is expected, not a bug.

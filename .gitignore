@@ -5,6 +5,11 @@ redlinebench/.env
 # IDE config
 .vscode/
 
+# Unstripped long-decode raw responses (Gemini 4 Carbon): ~32 MB of opaque
+# continuation_token state per run. The committed _raw.json beside each one is
+# identical except those tokens are replaced by a length marker.
+redlinebench/outputs/*/*_raw_full.json
+
 # Large archive folder (65 MB)
 results/dataset/test_files/archive and full/
 

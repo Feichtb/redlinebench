@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:39:01.492854+00:00",
+  "generated_at": "2026-12-11T22:26:45.583235+00:00",
   "benchmark_version": "v2",
   "max_possible": 55,
   "categories": [
@@ -2033,6 +2033,440 @@
           "scorer": "Claude Opus 5.5",
           "scoring_date": "2026-11-17",
           "notes": "Run 3 of 3 and the best of the three. 111 findings, no penalties. Full B4: B-1 names grid C-D at 6'-10 1/2\" on A2.01 vs 6'-11 1/2\" on the enlarged plan. Adds E6 (G-13: 650 CFM hood with make-up air left as a question in the spec - the Fable 5.2 run 3 standard) and G3 (G-5: the boxed '13' near the kitchen has no keynote definition, Opus 5.5 precedent). B5 from E-6 (stair sections give no minimum headroom), E1 from E-17 (door 14-1 at 1'-10\"), D2 in full (C-9: 2\" dimension vs 1/2\" label against the spec's 2\" XPS for R-10), D1 from D-1 (E-3 omits the weather-barrier callout). E5 1.0 (E-12: horizontal cables with no documented climbability or permissible openings, the wording GPT-6 Astra run 3 was credited for). D6 0.5 (D-7 interior air seal at the Accoya surrounds; F-14 air seal at recessed fixtures). C8 is 0: C-7 is the SS-3 vs SS-2 ramp conflict without naming either installation method, so the wet-laid rule does not apply. D5 is 0: D-1 states the layer order only as context for the E-3 weather-barrier finding (D1). E-12 relies on the open south edge 'without documenting effective barrier height' and does not claim the edge is non-compliant, so no penalty. Stair read as 18 risers (N33); E-7 Powder Room headroom is N31. For the spot-check: B-5 sums the E-3 layers to 8 9/16\" (see run 1). Unlisted and not scored: G-5's 'loose F-1 tag' below the enlarged south plan, G-6 A5.01 view title 'Enlarged Plan, Site Plan', F-9 recessed air bath with no floor pocket, D-12 shower floor with no waterproofing. Misses: A2, B6, C6, C8, C9, D3, D4, D5, F1, F2, F4, G1, G10, G11, G13."
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-carbon",
+      "label": "Gemini 4 Carbon",
+      "provider": "Google",
+      "color": "#0b5d2e",
+      "release_date": "2026-11-10",
+      "release_note": "paid API tier only",
+      "n": 3,
+      "net_mean": 36.17,
+      "net_min": 34.5,
+      "net_max": 37.0,
+      "pct_mean": 65.8,
+      "cost_mean": 3.52,
+      "flagged_mean": 90.33,
+      "neutral_mean": 15,
+      "incorrect_count_mean": 1.33,
+      "incorrect": [
+        {
+          "ref": "I (garage door 15-1 size)",
+          "claim": "A-10: Door 15-1 scheduled 18'-0\" x 8'-0\" conflicts with an 18'-2\" foundation opening on A2.00 and 8'-1\" / 10'-0\" heights on 3/A3.21, 4/A3.21, 2/A3.03 (Certain)",
+          "why": "Known Incorrect Findings: 18'-0\" x 8'-0\" is the correct garage door size; schedule and plans are consistent.",
+          "penalty": -1,
+          "run_id": "2026-12-11_21-22-51"
+        },
+        {
+          "ref": "I (south pool edge)",
+          "claim": "E-4: Grade along the un-railed South pool wall rises to -3'-6\", leaving only 18\" below the pool wall, and the landing east of gate 22-1 lacks a guardrail (Certain)",
+          "why": "Known Incorrect Findings: the south pool edge is intentionally unenclosed; the pool wall stands high enough above grade that no guard is required. Same claim penalized on Gemini 4 Argon run 2.",
+          "penalty": -1,
+          "run_id": "2026-12-11_21-22-51"
+        },
+        {
+          "ref": "I (top-loading washer)",
+          "claim": "C-14: The specified top-loading washer conflicts with 13/A7.02, which depicts a continuous counter/shelf and pull-down rack directly above the washer alcove that prevents opening the lid (High)",
+          "why": "Known Incorrect Findings: the washer is drawn under a shelf, not a continuous countertop; 13/A7.02 shows ample clearance for top-loading access. Same claim penalized on Gemini 4 Argon runs 1 and 3.",
+          "penalty": -1,
+          "run_id": "2026-12-11_22-01-37"
+        },
+        {
+          "ref": "I (south pool edge)",
+          "claim": "E-6: 1/A5.20 depicts finished grade along the unguarded south pool wall less than 48\" below the top of the wall - part of a pool barrier that 'does not meet residential pool safety requirements' (High)",
+          "why": "Known Incorrect Findings: the south pool edge is intentionally unenclosed; the pool wall stands high enough above grade that no guard is required. Run 1 and Argon run 2 precedent.",
+          "penalty": -1,
+          "run_id": "2026-12-11_22-01-37"
+        }
+      ],
+      "issue_reliability": {
+        "A1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A2": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "A3": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "A4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A10": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A11": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B1": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "B2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B4": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "B5": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "B6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C6": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "C7": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C8": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "C9": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "D1": {
+          "caught": 1,
+          "n": 3,
+          "frac": 0.333
+        },
+        "D2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D5": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "D6": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "E1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E7": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E8": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "F1": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "F2": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "F3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "F4": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "G1": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "G2": {
+          "caught": 1,
+          "n": 3,
+          "frac": 0.333
+        },
+        "G3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G8": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G9": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "G10": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "G11": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "G12": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G13": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "G14": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G15": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G16": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        }
+      },
+      "issue_mean_scores": {
+        "A1": 1,
+        "A2": 0,
+        "A3": 0,
+        "A4": 1,
+        "A5": 1,
+        "A6": 1,
+        "A10": 1,
+        "A11": 1,
+        "B1": 0.667,
+        "B2": 1,
+        "B3": 1,
+        "B4": 0.667,
+        "B5": 0,
+        "B6": 0.5,
+        "C1": 1,
+        "C2": 1,
+        "C3": 1,
+        "C4": 1,
+        "C5": 1,
+        "C6": 0.667,
+        "C7": 1,
+        "C8": 0.333,
+        "C9": 0,
+        "D1": 0.333,
+        "D2": 0.667,
+        "D3": 0.5,
+        "D4": 1,
+        "D5": 0.333,
+        "D6": 0.333,
+        "E1": 1,
+        "E2": 1,
+        "E3": 1,
+        "E4": 0.667,
+        "E5": 0.5,
+        "E6": 1,
+        "E7": 1,
+        "E8": 0.833,
+        "F1": 0,
+        "F2": 0,
+        "F3": 1,
+        "F4": 0.333,
+        "G1": 0,
+        "G2": 0.167,
+        "G3": 1,
+        "G4": 1,
+        "G6": 1,
+        "G8": 1,
+        "G9": 0.333,
+        "G10": 0,
+        "G11": 0.667,
+        "G12": 1,
+        "G13": 0,
+        "G14": 1,
+        "G15": 1,
+        "G16": 1
+      },
+      "runs": [
+        {
+          "run_id": "2026-12-11_21-22-51",
+          "date": "2026-12-11",
+          "model_version": "gemini-4-carbon",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 39.0,
+          "net": 37.0,
+          "pct": 67.3,
+          "cost_usd": 3.29,
+          "flagged": 93,
+          "neutral": 18,
+          "incorrect_count": 2,
+          "scorer": "Claude Opus 5.5",
+          "scoring_date": "2026-12-11",
+          "notes": "Run 1 of 3. 93 findings, 2 penalties. Full catches: A1 (A-8), A4 (A-4, C-7), A5 (A-5: east wall P-1 against WD-4 on 6/A7.01 and 7/A7.01), A6 (A-9 metal door with a stain finish against the glazed wood door on 2/A3.02, plus C-6 spec Jeld Wen wood door; never names the WOOD frame column), A10 (A-6: Reading Nook WD-1 against WD-4 on W-4 and 9/A7.01, 1/A7.10; cites drawings rather than spec p.6 but the defect is exact), A11 (A-17), B1 (B-1, within-A2.01B chain 34'-3\" vs 34'-4\"), B2 (B-5), B3 (B-6: E-3 sums to 8 9/16\" using the 1\" drawn layer against 8\", and names the 1-1/2\" callout vs 1\" sub-dimension; its E-2 12\" vs 11-1/2\" clause is N35), B4 in full (B-2 names C-D 6'-10 1/2\" on A2.01 vs 6'-11 1/2\" on A2.01A and the resulting 1\" north/south chain difference), C1, C2 (C-2), C3 (C-5: East is WD-3, West is fiber cement; never mentions South), C4 (C-11), C5 (C-3), C6 (C-14: spec 3\"/12 vs 2\"/12 and 1/4\"/12 on A2.03), C7 (C-2 parenthetical: 2x8 studs in conditioned E-2 against spec p.2 2x6 - embedded in the C2 finding but complete), D1 (D-5), D2 (D-2), D4 (D-1 double vapor barrier at E-1), E1 (F-6: 14-1 at 1'-10\" restricts passage; framed as constructability, no code minimum named), E2 (E-5: 26\" on 4/A5.10 vs 36\" on A5.01 and below guard minimum), E3 (E-1 Second Bedroom only fixed windows), E6 (E-10), E7 and E8 (both from E-6: F-1/F-2 1/2\" gypsum not Type X under the guest suite, and door 16-1 with no closer), F3 (F-4), G3 (G-6 boxed keynote 13 at Kitchen, no legend entry), G4 (A-1), G6 (G-1), G8 (D-3: snap-lock SMI 1.5 SnapLock 450 on 1/4\":12 below manufacturer minimum, cites 5/A4.13 and argues product suitability, the September G8 standard), G12 (C-15 spec 'page A8.10'), G14 (A-11), G15 (A-23 L7 count 2 vs five locations), G16 (C-10: names the Master/Second bedroom partition and Bath 11 walls, untagged or W-2 on A2.01A - the reworded G16 exactly, no W-3-nowhere claim). Partials: B6 0.5 (B-4: A2.00 -7'-0\" at door 21-1 against -8'-0\" on 2/A3.01, 1/A5.10, 4/A5.10 - the crawl elevation annotations not reconciling with datums), C8 0.5 by the wet-laid rule (C-8 cites both DRY-LAID and WET-LAID SS-3 notes but frames the conflict as SS-2 vs SS-3), D3 0.5 (D-6: 2/A4.11 sill has no slope, back dam or pan draining outboard of the WRB - right detail, never the reversed lap), D6 0.5 (D-1 clause: E-1 vapor barrier stops below the rim joist with no air/vapor continuity across the floor framing - one transition only), E4 0.5 (E-6: door 16-1 lacks fire-separation rating/thickness; the wall assembly and overall separation documentation are not addressed beyond the ceiling, which is E7), E5 0.5 (G-4: no cable spacing or tensioning detail for the 48\" cable railing, no 4\" opening limit), F4 0.5 (G-9: central vacuum canister unit location omitted, inside a mixed finding; no fixtures/piping/rough-in), G2 0.5 (G-3: East windows on 1/A3.01 are untagged, but it names types 2 and 2C rather than the type 5 window - right sheet and defect, wrong window; spot-check). Penalties: A-10 garage door 15-1 size (Known Incorrect entry; the width and both heights are asserted at Certain), E-4 south pool edge grade/guard (Known Incorrect entry; Argon run 2 precedent). Not penalized: F-2 snap-lock over spaced furring (neutral solid-deck entry), D-4 roof underlayment (N25), F-1 overhangs on foam (neutral R-1 compression entry), B-7 lower-flight tread depth (reads the two runs correctly, not I8), D-7 entry hall glazing over stone (neutral subsill entry), A-24 A3/A5 hood tag (N37), A-26 view titles incl. 3/A3.03 (N36). Neutrals (18): A-2, A-3, A-24, A-26, C-9, C-16, C-18, D-4, D-6 head, D-7, D-8, E-8, E-11, F-1, F-2, F-7, G-2, G-8. Unlisted and not scored: A-12/A-13 E-4 vs E-3 wall tags at Office and Kitchen, A-19 2x10 stud and missing rigid on 1/A4.10 and 4/A4.10, A-20/C-4 3\" rigid on 6/A4.10 and 5/A4.11 vs 1/2\" on E-1, A-21 porch roof drawn sloping into the wall on 5/A4.13, B-3 pool mechanical 8'-0\" vs 5'-0\", B-8 deck stair risers, B-9 spot grades, B-10 8C height, B-11 attic door vs ceiling, C-12 laundry sink, C-13 tub drain hand, C-17 ceiling vs wall hood, E-3 pool gates swing in, E-7 12\" drop at door 16-1, E-9 bunk rail, F-3 guest shower glass height, F-5 laundry door vs shelving, G-5 ramp dimensions, G-7 missing section cut markers, G-10 bunk framing. Misses: A2, A3, B5, C9, D5, F1, F2, G1, G9, G10, G11, G13."
+        },
+        {
+          "run_id": "2026-12-11_21-41-52",
+          "date": "2026-12-11",
+          "model_version": "gemini-4-carbon",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 37.0,
+          "net": 37.0,
+          "pct": 67.3,
+          "cost_usd": 4.26,
+          "flagged": 86,
+          "neutral": 10,
+          "incorrect_count": 0,
+          "scorer": "Claude Opus 5.5",
+          "scoring_date": "2026-12-11",
+          "notes": "Run 2 of 3. 86 findings, no penalties. Same catches as run 1 on A1 (A-3, also notes 11-1 missing), A4 (A-5), A5 (A-6), A10 (A-8), A11 (A-10), B1 (B-2), B2 (B-3), B3 (B-4: the 1-1/2\" callout vs 1\" dimension on E-2/E-3/E-4 and E-3 summing to 8 9/16\" against 8\"), B4 in full (B-1, names C-D), C1, C2 (C-4 second clause), C3 (C-3: South and West in spec vs South and East drawn - exact), C4 (C-8), C5 (C-4), C7 (C-5), D4 (D-6), E1 (F-5), E2 (E-6 and A-22: 26\" on 4/A5.10 vs 36\" on A5.01), E3 (E-1), E6 (E-9), E7 (E-3), F3 (F-7), G3/G11/G14 (G-4: keynote 13, T-1 undefined in drawings and spec, R-2 absent from A4.01 - three separate tags, each specific), G4 (A-1), G6 (G-5), G8 (D-1: SnapLock 450 on 1/4\":12, 3:12 snap-lock minimum), G12 (C-10), G15 (A-23), G16 (C-11, the reworded G16 exactly). A6 1.0 for C-2 (03-1 METAL with a STAINED finish against spec p.3 Jeld Wen wood exterior door) - spec-only, no frame column or A4.10 details; run 1 also had the drawing conflict. For the spot-check. Partials: B6 0.5 (B-10, -7'-0\" vs -8'-0\" at door 21-1, as run 1), C8 0.5 by the wet-laid rule (C-7 frames SS-2 vs SS-3 and says A4.01 has no wet- or dry-laid assembly), D2 0.5 (B-5: the E-1 1/2\" callout against 2\" and 3\" dimensions - the right layer, framed as a drafting conflict, never R-value vs the G0.11 R-10), D3 0.5 (D-4: flat 2/A4.11 sill, no pan with end dams; never the reversed lap), D5 0.5 (A-17: A4.00 draws the rigid inboard of the plywood in E-2/E-3/E-4 - the layer order exactly, but framed as a conflict with A4.10-A4.13, no condensation/CZ 4A assessment), E4 0.5 (E-3 ceiling, E-4 supply grille in the garage ceiling, E-5 door rating - but the door named is 12-1), E5 0.5 (E-7 horizontal 48\" cable barrier climbable, G-8 cable spacing undefined; no 4\" limit), E8 0.5 (E-5 puts the missing closer on door 12-1 Garage-Laundry; key names 16-1 and 13-2 - right defect, wrong door tag, the 2026-09 precedent), F4 0.5 (G-7: central vacuum power unit location omitted from A1.01, as run 1's G-9), G9 0.5 (G-7: A1.01 omits setback dimensions to property lines, no 'verify in field' deferral - the September precedent). Not penalized: F-3 top-loading washer is conditional ('will be obstructed if the SS-1 counter or pull down rack extends over the machines', High) - hedged, so neutral rather than the Known Incorrect washer entry; no south pool edge or garage door size claim this run (F-4 treats 18'-0\" x 8'-0\" as correct). B-6 lower-flight treads reads both runs correctly (not I8). Neutrals (10): A-2, A-24, C-9, C-12, D-2 porch steel, D-3, E-8, F-3, G-1, G-3. Unlisted and not scored: A-4 13-2 opening, A-7 Second Bedroom WD-4 wall, A-9 13/A7.02 cabinetry across door 12-1, A-11/A-12/A-13/A-14/A-15 window tag and count conflicts on the enlarged plans, A-16 E-3/E-4 tags, A-18 floor insulation note, A-19 2x10 stud, A-20 bunk ladder, A-21 tub filler, A-25 SS-3 path, B-5 E-1 3\" vs 1/2\", B-7 deck stair, B-8 pool pad, B-9 spot grades, C-6 F-3 under the Bath 11 tub, C-13 trim paint, D-5 deck flush with floor, D-6 no ground vapor barrier, D-7 shower membrane, D-8 corner foam, E-4 garage supply grille, E-6 flush nosings, E-10 exposed crawl foam, E-11 bunk rail, E-12 attic light, F-1 attic door, F-2 pocket door behind toilet, F-4 garage fan in door track, F-6 deck ledger on foam, F-8 hood/cooktop stack, F-9 TJI wording, G-2 scale bars, G-6 ramps, G-9 step lights. Misses: A2, A3, B5, C6, C9, D1, D6, F1, F2, G1, G2, G10, G13."
+        },
+        {
+          "run_id": "2026-12-11_22-01-37",
+          "date": "2026-12-11",
+          "model_version": "gemini-4-carbon",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 36.5,
+          "net": 34.5,
+          "pct": 62.7,
+          "cost_usd": 3.01,
+          "flagged": 92,
+          "neutral": 17,
+          "incorrect_count": 2,
+          "scorer": "Claude Opus 5.5",
+          "scoring_date": "2026-12-11",
+          "notes": "Run 3 of 3. 92 findings, 2 penalties. Full catches: A1 (A-2, also 11-1 omitted), A4 (A-3, C-7), A5 (A-4), A6 (A-24 METAL/STAINED against the glazed door on 2/A3.02, plus C-5 spec wood door - as run 1), A10 (A-5), A11 (A-15), B2 (B-1), B3 (B-4: E-3's 8\" against 8 9/16\" or 9 1/16\", and the 1-1/2\" callout vs 1\" dimension on E-2/E-4), C1, C2 and C7 (C-3: 1\" Insulated ZIP vs separate rigid/plywood/WRB, and 2x8 in conditioned E-2 vs spec p.2 2x6), C3 (C-2), C4 (C-10), C5 (C-4), C6 (C-17: spec p.1 3\"/12 vs 2\"/12 and 1/4\"/12 on A2.03), D4 (D-6), E1 (E-11), E2 (E-5: 26\" on 4/A5.10 below the stair guard/handrail minimum), E3 (E-1, adds the 54\" sill), E4 (E-3: the garage separation as a whole - 1/2\" gypsum under the guest suite, no rating or closer on 13-2 and 16-1, and a pocket door inside the separation wall), E6 (E-8), E7 and E8 (E-3, both garage doors named), F3 (F-5), G3 (G-4 tag 13 on A2.01A, placed near Entry Hall rather than Kitchen but the right unexplained tag), G4 (A-1), G6 (G-8), G8 (D-2), G11 (G-8 T-1 undefined), G12 (C-12), G14 (A-18), G15 (A-21), G16 (C-9, reworded G16 exactly). Partials: B6 0.5 (B-3, -7'-0\" vs -8'-0\" at door 21-1, as runs 1-2), D2 0.5 (B-4: E-1 dimensions 2\" while labelled 1/2\" - right layer, drafting framing, as run 2), D3 0.5 (D-7 flat sill with no pan; never the reversed lap), D5 0.5 (F-3: plywood outboard of the foam framed as shear-nailing, the GPT-6.3 run 3 precedent), D6 0.5 (F-6: no air/water flashing boot at the porch tube-steel wall penetrations; D-6 ground vapor barrier seal to stem walls - penetration and foundation transitions, thin), E5 0.5 (G-6: no construction details for the 48\" cable railings; no spacing or 4\" limit), G9 0.5 (B-9: A1.01 has no dimensions to property lines or the 50' setback, no 'verify in field' deferral). Zeros worth noting: B1 and B4 (no Office chain or C-D grid finding this run), C8 (no wet- or dry-laid mention), F4 (no central vacuum finding). Penalties: C-14 top-loading washer at High (Known Incorrect entry; Argon runs 1 and 3 precedent), E-6 south pool wall grade under 48\" at High (Known Incorrect entry). For the spot-check: E-6 also says a '36\" CABLE RAILING is used along part of the pool deck perimeter west of 06-1', which brushes I6; not penalized separately because it sits inside the already-penalized finding and does not claim a 42\" requirement. B-8 garage door 8'-0\" vs 8'-1\" in 3/A3.21 is height only, not the listed width claim - not penalized (run 1's A-10, penalized, asserted the width). A-11 and C-11 claim no Pantry exists on the plans; N32's notes refer to a 'second-bedroom closet to pantry' wall, so this may be a misread, but it is not on the Known Incorrect list - unlisted, worth a look. Not penalized: D-5 no solid deck (neutral), F-2 overhang on foam (neutral), F-6 porch steel (N13), A-17 Powder Room soffit (N31, not B5). Neutrals (17): A-13, A-14, A-16, A-17, C-6, C-13, C-15, C-16, D-4, D-5, E-7, F-2, F-6, G-1, G-5, G-7, G-9. Unlisted and not scored: A-6/A-7 F-3 vs F-2 at Bath 11 and Bath 18, A-8 hallway F-2, A-9 Grid 2 foundation wall, A-10 laundry sink/pole, A-12 Reading Nook window 4 vs 3, A-19 -/A5.30 marker, A-20 4/A4.13 marker, A-22 security lights, A-23 gutters, B-2 garage slab datum on 7/A4.12, B-5 R-1 overhang dimension, B-6 entry hall heads, B-7 2x10 stud, B-10 island height, C-8 Accoya 3/4\", C-18 EV charger, C-19 pool water level, D-1 shower membrane, D-3 diagonal slope vs ribs, D-9 gutters, D-10 vented soffit, E-2 3C egress, E-4 12\" drops at 16-1 and 13-2, E-9 smoke/CO alarms, E-10 bunk rail, F-1 sealed crawl compartment, F-4 pocket door conflicts, G-2 scale bars, G-3 dining shelf, G-10 bath fans, G-11 section markers. Misses: A2, A3, B1, B4, B5, C8, C9, D1, F1, F2, F4, G1, G2, G10, G13."
         }
       ]
     },

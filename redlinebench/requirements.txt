@@ -3,6 +3,10 @@
 
 anthropic>=0.40.0
 openai>=1.60.0
-google-genai>=1.0.0
+# >=2.30.1: automatic long-decode continuation. Older SDKs stop Gemini 4
+# Carbon at the 65,536-token hop cap with finish_reason CONTINUATION and an
+# empty answer (2026-12-11). Kept <3: v3 changed the default API version and
+# HTTP client.
+google-genai>=2.30.1,<3
 python-dotenv>=1.0.0
 

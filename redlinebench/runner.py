@@ -162,6 +162,20 @@ MODEL_CONFIG: dict[str, dict[str, Any]] = {
         "thinking_type": "enabled",     # adaptive unsupported on this model
     },
     # ── Google Gemini ──────────────────────────────────────────────────────
+    # Google's flagship as of 2026-11-10 (supersedes Argon, which is deprecated
+    # and routes to Carbon from 2026-12-15). ID verified against ListModels and
+    # thinking_level="high" accepted on a probe call, 2026-12-11. Streamed.
+    # max_tokens is set to the model maximum (1,048,576, accepted on a probe)
+    # rather than omitted: the 65,536 default was the whole budget for thinking
+    # + answer, and the first run (outputs/2026-12-11_19-53) spent all of it
+    # thinking and returned MAX_TOKENS with an empty answer. Setting the cap to
+    # the maximum keeps the "no cap" policy's intent.
+    "gemini-4-carbon": {
+        "provider": "gemini",
+        "max_tokens": 1048576,
+        "thinking_level": "high",
+        "stream": True,
+    },
     # Google's flagship reasoning model (released 2026-10-13). ID verified
     # against ListModels on 2026-10-26. Argon uses discrete thinking levels
     # (low/medium/high, default medium) rather than a token budget; "high"
@@ -342,6 +356,10 @@ PRICING: dict[str, tuple[float, float]] = {
     # Introductory rate, valid through 2026-11-30 (4/20 thereafter). This is
     # what the run actually costs today, so it is the rate we record.
     "gemini-4-argon":                     (2.00 / 1_000_000,  10.00 / 1_000_000),
+    # Standard list rate. The $2/$10 launch promo ended 2026-11-30, before
+    # any run, so $4/$20 is both the list price and what the run costs.
+    # No long-context tier is published for Carbon.
+    "gemini-4-carbon":                    (4.00 / 1_000_000,  20.00 / 1_000_000),
     "grok-4.7":                           (2.00 / 1_000_000,   6.00 / 1_000_000),
     "gpt-5.6-sol":                        (5.00 / 1_000_000,  30.00 / 1_000_000),
     "gpt-5.5":                            (5.00 / 1_000_000,  30.00 / 1_000_000),

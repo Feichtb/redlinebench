@@ -1,0 +1,30 @@
+{
+  "prompt_file": "review.txt",
+  "prompt_version": "v1",
+  "drawings_pdf": "211020 Bonfire House_Architectural_current.pdf",
+  "specs_pdf": "211020 Bonfire House_Specifications_current.pdf",
+  "run_timestamp": "2026-12-11T21:41:52.631413+00:00",
+  "errors": [],
+  "models_run": [
+    "gemini-4-carbon"
+  ],
+  "results": [
+    {
+      "model_name": "gemini-4-carbon",
+      "model_version": "gemini-4-carbon",
+      "run_number": 1,
+      "timestamp_start": "2026-12-11T21:22:51.889726+00:00",
+      "timestamp_end": "2026-12-11T21:41:52.631413+00:00",
+      "latency_seconds": 1140.75,
+      "input_tokens": 179660,
+      "output_tokens": 11701,
+      "thinking_tokens": 117083,
+      "cost_usd": 3.29432,
+      "temperature": null,
+      "error": null
+    }
+  ],
+  "run_directory": "C:\\dev\\arch_documentation_benchmark\\redlinebench\\outputs\\2026-12-11_21-22-51",
+  "batch_note": "Produced by a single `runner.py --models gemini-4-carbon --runs 3` invocation (google-genai 2.34.0 from redlinebench/.venv, automatic long-decode continuation) that wrote all three runs to 2026-12-11_21-22. Split into one folder per run (folder name = that run's start time) to match the one-run-per-folder convention build_data.py requires, as with the 2026-09-15 Sonnet 4.5 batch. The unmodified batch manifest is kept at 2026-12-11_21-22/manifest_batch_original.json.",
+  "raw_note": "continuation_token values (opaque, encrypted long-decode model state, ~32 MB per run) are replaced in the committed _raw.json by a length marker. The untouched response is kept beside it as _raw_full.json, gitignored and local only (decided 2026-12-11 to keep the repo small; every other field is unchanged)."
+}

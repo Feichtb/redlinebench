@@ -88,8 +88,11 @@ MODEL_DISPLAY_OVERRIDES: dict[str, dict[str, str]] = {
     "claude-sonnet-4-6":              {"label": "Claude Sonnet 4.6", "provider": "Anthropic", "color": "#d46058"},
     "claude-haiku-4-5":               {"label": "Claude Haiku 4.5",  "provider": "Anthropic", "color": "#c84838"},
     "claude-sonnet-4-0":              {"label": "Claude Sonnet 4.0", "provider": "Anthropic", "color": "#e09088"},
+    # Deep green, so Google's two Gemini 4 models read as one family: clears
+    # dE 29.7 from every other model, nearest Argon.
+    "gemini-4-carbon":                {"label": "Gemini 4 Carbon",   "provider": "Google",    "color": "#0b5d2e"},
     # Google green rather than another amber: clears dE 32 from every other model.
-    "gemini-4-argon":                 {"label": "Gemini 4 Argon",    "provider": "Google",    "color": "#2e9e4f"},
+    "gemini-4-argon":                {"label": "Gemini 4 Argon",    "provider": "Google",    "color": "#2e9e4f"},
     "gemini-3.1-pro-preview":         {"label": "Gemini 3.1 Pro",    "provider": "Google",    "color": "#b48030"},
     "gemini-3-flash-preview":         {"label": "Gemini 3 Flash",    "provider": "Google",    "color": "#8a5a10"},
     # Teal, not another blue: the OpenAI blues are saturated (every untried blue
@@ -174,6 +177,7 @@ RELEASE_DATES: dict[str, tuple[str, str]] = {
     "gpt-6.1-sol":                   ("2026-09-29", ""),
     "gemini-4-argon":                ("2026-10-13", ""),
     "claude-fable-5-2":              ("2026-11-09", ""),
+    "gemini-4-carbon":               ("2026-11-10", "paid API tier only"),
     "gpt-6.2-astra":                 ("2026-11-17", "API release"),
     "gpt-6.3-astra":                 ("2026-12-11", "API release"),
 }
