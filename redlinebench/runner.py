@@ -85,6 +85,15 @@ MODEL_CONFIG: dict[str, dict[str, Any]] = {
         "thinking_type": "adaptive",    # no budget_tokens; uses output_config.effort
         "output_effort": "high",        # matches the Opus runs for a fair comparison
     },
+    # Opus 5.6 (2026-12-21). Match Opus 5.5 effort and output ceiling.
+    # The 5.6 migration guide requires omitting sampling parameters, even at 1.
+    "claude-opus-5-6": {
+        "provider": "anthropic",
+        "max_tokens": 128000,
+        "thinking_type": "adaptive",
+        "output_effort": "high",
+        "no_temperature": True,
+    },
     # Opus 5.5 (released 2026-09-22). Same adaptive-thinking request surface as
     # Opus 5: send only {"type": "adaptive"} and control depth via
     # output_config.effort. 1M context / 128K max output — max_tokens set to the
@@ -338,6 +347,7 @@ PRICING: dict[str, tuple[float, float]] = {
     "claude-fable-5-2":                   (8.00 / 1_000_000, 40.00 / 1_000_000),
     "claude-fable-5-1":                   (10.00 / 1_000_000, 50.00 / 1_000_000),
     "claude-fable-5":                     (10.00 / 1_000_000, 50.00 / 1_000_000),
+    "claude-opus-5-6":                    (4.00 / 1_000_000, 20.00 / 1_000_000),
     "claude-opus-5-5":                    (4.00 / 1_000_000, 20.00 / 1_000_000),
     "claude-opus-5":                      (5.00 / 1_000_000, 25.00 / 1_000_000),
     "claude-opus-4-8":                    (5.00 / 1_000_000, 25.00 / 1_000_000),  # verify pricing
@@ -566,7 +576,7 @@ class ModelAdapter(ABC):
 class ClaudeAdapter(ModelAdapter):
     """
     Extended thinking is enabled for all Claude models.
-    Temperature is forced to 1 when thinking is active (API requirement).
+    Send temperature 1 with thinking unless the model rejects sampling parameters.
     Both PDFs are attached as document blocks before the prompt text.
     """
 
@@ -613,7 +623,8 @@ class ClaudeAdapter(ModelAdapter):
             thinking_type = self.config.get("thinking_type", "adaptive")
             kwargs["thinking"] = {"type": thinking_type}
             kwargs["output_config"] = {"effort": output_effort}
-            kwargs["temperature"] = 1
+            if not self.config.get("no_temperature"):
+                kwargs["temperature"] = 1
         elif thinking_budget:
             # Extended thinking requires temperature=1 (API enforced).
             # Older models use type "enabled"; newer models use "adaptive".
@@ -628,7 +639,14 @@ class ClaudeAdapter(ModelAdapter):
 
         # Use streaming — required by the Anthropic SDK for requests that may
         # exceed 10 minutes (large PDFs + extended thinking + high max_tokens).
+        progress = _StreamProgress()
         with self._client.messages.stream(**kwargs) as stream:
+            # Show activity without printing response content. The SDK accumulates
+            # these same events for get_final_message() as we iterate.
+            for event in stream:
+                delta = getattr(event, "delta", None)
+                progress.tick(thought=getattr(delta, "thinking", "") or "",
+                              text=getattr(delta, "text", "") or "")
             response = stream.get_final_message()
 
         # Separate thinking blocks from text blocks
@@ -639,11 +657,10 @@ class ClaudeAdapter(ModelAdapter):
             # thinking blocks are captured in raw_response; not needed for text output
 
         usage = response.usage
-        # Anthropic does not report thinking tokens separately -- output_tokens
-        # already includes them and there is no field that breaks them out. This
-        # previously read cache_creation_input_tokens, which is a different thing
-        # entirely (and was 0 on every run, so no recorded number was affected).
-        thinking_tokens = 0
+        # Newer responses include a breakdown. This is a subset of output_tokens,
+        # so report it separately without adding it to the billed token count.
+        details = getattr(usage, "output_tokens_details", None)
+        thinking_tokens = getattr(details, "thinking_tokens", 0) or 0
 
         return {
             "text": "\n".join(text_parts),
@@ -652,7 +669,7 @@ class ClaudeAdapter(ModelAdapter):
             "thinking_tokens": thinking_tokens,
             "model_version": response.model,
             "raw_response": response.model_dump(),
-            "temperature": kwargs["temperature"],
+            "temperature": kwargs.get("temperature"),
         }
 
 

@@ -1,0 +1,29 @@
+{
+  "prompt_file": "review.txt",
+  "prompt_version": "v1",
+  "drawings_pdf": "211020 Bonfire House_Architectural_current.pdf",
+  "specs_pdf": "211020 Bonfire House_Specifications_current.pdf",
+  "run_timestamp": "2026-12-22T01:45:51.326611+00:00",
+  "run_directory": "C:\\dev\\arch_documentation_benchmark\\redlinebench\\outputs\\2026-12-22_01-27",
+  "models_run": [
+    "claude-opus-5-6"
+  ],
+  "results": [
+    {
+      "model_name": "claude-opus-5-6",
+      "model_version": "claude-opus-5-6",
+      "run_number": 1,
+      "timestamp_start": "2026-12-22T01:27:49.046286+00:00",
+      "timestamp_end": "2026-12-22T01:33:49.891197+00:00",
+      "latency_seconds": 360.84,
+      "input_tokens": 118725,
+      "output_tokens": 43503,
+      "thinking_tokens": 32206,
+      "cost_usd": 1.34496,
+      "temperature": null,
+      "error": null
+    }
+  ],
+  "errors": [],
+  "batch_note": "Produced by a single `runner.py --models claude-opus-5-6 --runs 3` invocation that wrote all three runs to 2026-12-22_01-27. Split into one folder per run (folder name = that run's start time) to match the one-run-per-folder convention build_data.py requires. The unmodified batch manifest is kept at 2026-12-22_01-27/manifest_batch_original.json. The split manifest reports thinking_tokens from usage.output_tokens_details in the raw response. The batch runner recorded 0 before supporting this field. Output tokens already include thinking, and cost is unchanged."
+}

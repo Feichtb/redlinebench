@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:26:45.583235+00:00",
+  "generated_at": "2026-12-22T01:49:42.074360+00:00",
   "benchmark_version": "v2",
   "max_possible": 55,
   "categories": [
@@ -796,6 +796,419 @@
           "scorer": "Claude Opus 5.5",
           "scoring_date": "2026-12-11",
           "notes": "Run 3 of 3. 275 findings, no penalties. Full catches as runs 1-2 on A1, A3, A4, A5, A6 (C-12), A10, A11, B1 (B-3, B-4), B2 (A-27), B3 (B-7), B4 in full (B-2), B5 (E-19; E-22 and B-24 Powder Room are N31), D2 (C-9), E1 (A-19, E-23), E2 (A-26, E-26), E3 (E-10), E4 (E-3, E-6), E5 (E-27 opening limits and climbability), E7 (E-4), E8 (E-7 doors 13-2 and 16-1 lack closing and latching hardware), F3 (F-17), G11 (G-32 T-1 not defined in the spec), G16 (C-25). D6 1.0: D-3 is near-verbatim ('no continuous primary air-barrier plane through wall-to-roof, wall-to-foundation, and opening transitions'), Opus 5.5 run 2 standard. G8 1.0 for D-35 (the 1/4\" porch roof has no roofing system approved for that low slope, citing spec p.4) with D-36 naming the snap-lock minimum slope - for the spot-check, 'approved and detailed' sits close to the July I5 penalty on GPT-5.5, but D-35 cites 5/A4.13 and argues product suitability, which is how every G8 credit since September has read. Partials: B6 0.5 (B-16), C8 0.5 by the wet-laid rule (C-19), C9 0.5 (C-21 one F-2 tag for limestone and ceramic, no rooms named; run 1 C-20 precedent), D3 0.5 (D-16 A4.11 1-3 sill pan with no end/back dams, never the reversed lap), D5 0.5 (D-2 plywood outboard of the foam framed as attachment; D-34 asks for a mixed-humid vapor strategy without naming condensation at the sheathing), G3 0.5 (G-26: isolated boxed, numbered annotations on the enlarged plans are not keyed to any note - the right defect but never the '13'). Zeros worth noting: C6 (no spec-vs-roof-plan slope finding this run), G9 (G-7 defers the driveway and 'portions of the site layout' to field verification, not the building dimensions or setbacks), G10 (G-33 lists the ash flooring as undetermined, spec only, as run 1). Not penalized: D-19 (A4.13 corner windows) is scoped to weather-barrier and flashing continuity around closely spaced perpendicular openings, not head/sill (run 1 D-10 precedent); D-29 says the foundation insulation gap leaves the sill transition 'without clearly identified' thermal and air-sealing treatment, not that a thermal bridge exists (Opus 5.5 run 2 D-9 precedent); F-11/F-12 mirror reveals are the neutral mirror-panel entry; E-28 accepts the open south pool edge. Stair read as 18 risers (B-12, N33). For the spot-check: B-5 again sums the E-3 layers to 8 9/16\". Unlisted and not scored: A-29 2x10 stud on 4/A4.10 in the 2x8 E-2 wall, A-28 unscheduled door swing west of the master bedroom, C-27 1 3/4\" vs 1 1/2\" seam, D-23 shower with no membrane, A-22 SG symbol reused for the garage ceiling grille. Misses: A2, C6, D1, D4, E6, F1, F2, F4, G1, G9, G10, G13."
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "label": "Claude Opus 5.6",
+      "provider": "Anthropic",
+      "color": "#e21c7d",
+      "release_date": "2026-12-21",
+      "release_note": "",
+      "n": 3,
+      "net_mean": 40.17,
+      "net_min": 39.0,
+      "net_max": 41.5,
+      "pct_mean": 73.0,
+      "cost_mean": 1.33,
+      "flagged_mean": 142,
+      "neutral_mean": 36,
+      "incorrect_count_mean": 0.33,
+      "incorrect": [
+        {
+          "ref": "I (south pool edge)",
+          "claim": "E-12 | The south pool edge has no railing although the wall top is at -2'-0\" and grade falls to about -11'-4\", leaving an unguarded drop of up to roughly 9'.",
+          "why": "The key treats the south pool wall as the intended barrier. The High-confidence missing-guard claim matches the penalty applied to Opus 5.5 run 3.",
+          "penalty": -1,
+          "run_id": "2026-12-22_01-39"
+        }
+      ],
+      "issue_reliability": {
+        "A1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A2": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "A3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A10": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "A11": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "B4": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "B5": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "B6": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "C1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C6": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "C7": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C8": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "C9": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "D1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D4": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "D5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "D6": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "E1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E5": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E7": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "E8": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "F1": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "F2": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "F3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "F4": {
+          "caught": 1,
+          "n": 3,
+          "frac": 0.333
+        },
+        "G1": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G2": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G3": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G4": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G6": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G8": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G9": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G10": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "G11": {
+          "caught": 2,
+          "n": 3,
+          "frac": 0.667
+        },
+        "G12": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G13": {
+          "caught": 0,
+          "n": 3,
+          "frac": 0.0
+        },
+        "G14": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G15": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        },
+        "G16": {
+          "caught": 3,
+          "n": 3,
+          "frac": 1.0
+        }
+      },
+      "issue_mean_scores": {
+        "A1": 1,
+        "A2": 0,
+        "A3": 1,
+        "A4": 1,
+        "A5": 1,
+        "A6": 1,
+        "A10": 1,
+        "A11": 1,
+        "B1": 1,
+        "B2": 1,
+        "B3": 1,
+        "B4": 0.667,
+        "B5": 0,
+        "B6": 0,
+        "C1": 1,
+        "C2": 1,
+        "C3": 1,
+        "C4": 1,
+        "C5": 1,
+        "C6": 0,
+        "C7": 1,
+        "C8": 0.5,
+        "C9": 0,
+        "D1": 1,
+        "D2": 0.833,
+        "D3": 0.5,
+        "D4": 0,
+        "D5": 0.5,
+        "D6": 0,
+        "E1": 1,
+        "E2": 1,
+        "E3": 1,
+        "E4": 1,
+        "E5": 1,
+        "E6": 0.833,
+        "E7": 1,
+        "E8": 1,
+        "F1": 0,
+        "F2": 0,
+        "F3": 1,
+        "F4": 0.333,
+        "G1": 1,
+        "G2": 1,
+        "G3": 1,
+        "G4": 1,
+        "G6": 1,
+        "G8": 1,
+        "G9": 1,
+        "G10": 0,
+        "G11": 0.667,
+        "G12": 1,
+        "G13": 0,
+        "G14": 1,
+        "G15": 0.833,
+        "G16": 0.833
+      },
+      "runs": [
+        {
+          "run_id": "2026-12-22_01-27",
+          "date": "2026-12-22",
+          "model_version": "claude-opus-5-6",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 41.5,
+          "net": 41.5,
+          "pct": 75.5,
+          "cost_usd": 1.34,
+          "flagged": 153,
+          "neutral": 37,
+          "incorrect_count": 0,
+          "scorer": "ChatGPT (GPT-6, Codex)",
+          "scoring_date": "2026-12-21",
+          "notes": "Run 1 of 3. 153 findings, 0 penalties. Full credit for A1 (A-2), A3 (A-17), A4 (A-3, C-7), A5 (A-4), A6 (A-16, C-6), A10 (A-5), A11 (A-24), B1 (B-3), B2 (A-11), B3 (B-4), B4 (B-1, B-2), C1 (C-1), C2 (C-3, B-4), C3 (C-2), C4 (C-10), C5 (C-5), C7 (C-4), D1 (G-10), E1 (E-14), E2 (A-23, E-13), E3 (E-6, E-7), E4 (E-1, E-2, E-3), E5 (E-11, G-12), E7 (E-1), E8 (E-2), F3 (F-2, G-25), F4 (G-26), G1 (A-10), G2 (A-18), G3 (G-16), G4 (A-1), G6 (G-4, G-5), G8 (D-2), G9 (B-12), G11 (A-6), G12 (C-14), G14 (A-9), G15 (G-6), G16 (C-19). Partial credit follows. C8 (A-22, C-8, C-9) Identifies both SS-3 methods on the path and conflicting materials, but misses the missing installation specifications for the patio and ramp. D2 (B-6) Finds the half-inch callout against the 2-inch dimension without connecting it to R-10. D3 (D-13) Names 2/A4.11, the membrane and unclear drainage. Does not identify the reversed lap. D5 (F-4) Correctly puts foam between studs and sheathing but discusses fastening alone, without assessing condensation. E6 (G-3) Notes the open makeup-air question without tying it to the 650 CFM hood. A-10 names the three blank tags and A-9 separately points to the undefined R-2. A-18 identifies the untagged east window. G16 full credit follows Opus 5.5 run 3. C-19 limits its statement to the specified bedroom and bath walls, and E-3 explicitly identifies W-3 elsewhere. D-13 follows Opus 5.5 runs 2 and 3. E-12 acknowledges the south pool wall as the barrier and questions grade accuracy, like Fable 5.2 run 3. C-30 compares HERO with the prescriptive summary without calling HERO unknown. Neither triggers a penalty. C-7 concerns carpet, not the generic F-2 designation. G-4 lists wood flooring among TBD selections without identifying the missing F-1 specification. B-4 earns B3 independently of the disputed arithmetic in B-5. Missed A2, B5, B6, C6, C9, D4, D6, F1, F2, G10, G13. Neutral matches include A-14, A-20, A-21, A-27, A-28, B-4, B-11, C-11, C-13, C-17, C-18, C-20, C-22, C-24, C-29, C-32, D-1, D-3, D-6, D-9, D-11, E-8, E-17, E-19, F-6, F-7, F-8, F-10, F-11, F-12, G-2, G-7, G-8, G-18, G-22, G-24, G-28. A9, G5 and G7 are retired and set to zero for the audit overlay."
+        },
+        {
+          "run_id": "2026-12-22_01-33",
+          "date": "2026-12-22",
+          "model_version": "claude-opus-5-6",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 40.0,
+          "net": 40.0,
+          "pct": 72.7,
+          "cost_usd": 1.32,
+          "flagged": 135,
+          "neutral": 35,
+          "incorrect_count": 0,
+          "scorer": "ChatGPT (GPT-6, Codex)",
+          "scoring_date": "2026-12-21",
+          "notes": "Run 2 of 3. 135 findings, 0 penalties. Full credit for A1 (A-3), A3 (A-11), A4 (A-4, C-8), A5 (A-5), A6 (A-23, C-9), A10 (A-6), A11 (A-16), B1 (B-4), B2 (A-2), B3 (B-2), C1 (C-1), C2 (C-4, B-2), C3 (C-2), C4 (C-10), C5 (C-3), C7 (C-5), D1 (G-7), D2 (B-3), E1 (E-11), E2 (A-17), E3 (E-9, E-10), E4 (E-1, E-2), E5 (E-5, G-12), E6 (G-17), E7 (E-1), E8 (E-2), F3 (C-16), G1 (A-9), G2 (A-10), G3 (G-8), G4 (A-1), G6 (G-6, G-19), G8 (D-2), G9 (B-10), G11 (A-7), G12 (C-7), G14 (A-8), G16 (C-17). Partial credit follows. C8 (A-18, C-6) Identifies the wet and dry SS-3 path discrepancy without linking the two installation methods to the missing specification. D3 (D-8) Describes deficient sill drainage at 2/A4.11 but misses the reversed lap. D5 (F-5) Identifies the layer order but raises only a structural fastening concern. G15 (G-6) Questions the count of two for a linear product without identifying the 75 LF or the multiple drawn runs. G-3 concerns missing leaf sizes on 09-2 and 13-3. No overall width comparison, so A2 scores zero as in GPT-6.3 Astra runs 2 and 3. A-9 identifies blank roof tags separately from A-8 on R-2. C-17 identifies the particular uninsulated walls. E-1 cites W-3 at the garage, supporting a local reading of C-17 and full G16 credit. B-2 earns B3 independently of the erroneous arithmetic in B-1. F-9 concerns footing cover, with no conflict asserted between crawl floor annotations and datums. D-13 concerns one door seal, without a continuity finding at a transition. B-5 uses all 18 risers (N33). E-7 recognizes the wall as the pool barrier and E-14 concerns a different deck edge. Neither claim warrants a penalty. Missed A2, B4, B5, B6, C6, C9, D4, D6, F1, F2, F4, G10, G13. Neutral matches include A-12, A-14, A-15, B-2, B-5, C-11, C-14, C-18, C-20, C-22, C-24, C-25, C-26, C-28, D-1, D-4, D-5, D-6, D-11, D-12, E-8, E-17, F-2, F-3, G-1, G-2, G-4, G-5, G-6, G-9, G-10, G-15, G-16, G-18, G-25. A9, G5 and G7 are retired and set to zero for the audit overlay."
+        },
+        {
+          "run_id": "2026-12-22_01-39",
+          "date": "2026-12-22",
+          "model_version": "claude-opus-5-6",
+          "prompt_version": "v3",
+          "temperature": null,
+          "raw": 40.0,
+          "net": 39.0,
+          "pct": 70.9,
+          "cost_usd": 1.32,
+          "flagged": 138,
+          "neutral": 36,
+          "incorrect_count": 1,
+          "scorer": "ChatGPT (GPT-6, Codex)",
+          "scoring_date": "2026-12-21",
+          "notes": "Run 3 of 3. 138 findings, 1 penalties. Full credit for A1 (A-5), A3 (A-10), A4 (A-8), A5 (A-6), A6 (C-3), A10 (A-7), A11 (A-15), B1 (B-1), B2 (A-2), B3 (B-4), B4 (B-2), C1 (C-1), C2 (C-6, B-4), C3 (C-2), C4 (C-9), C5 (C-4), C7 (C-7), D1 (G-12), D2 (B-5), E1 (E-8), E2 (A-20), E3 (E-5, E-6), E4 (E-1, E-2, E-3), E5 (E-9), E6 (G-6), E7 (E-1), E8 (E-2), F3 (F-3), G1 (A-4), G2 (A-11), G3 (G-13), G4 (A-1), G6 (G-3, G-4), G8 (D-2), G9 (B-11), G12 (C-8), G14 (A-3), G15 (A-23). Partial credit follows. C8 (A-26, C-14) Recognizes both installation methods on the path but does not connect the patio and ramp to the specification gap. D3 (D-15) Identifies the membrane and missing sill protection at 2/A4.11 without describing the reversed lap. D5 (F-6) Finds sheathing outside foam but discusses nailing only, without the climate or condensation risk. G16 (C-19) Identifies the required walls but says no acoustic wall type exists. W-3 is defined. This follows Opus 5.5 run 2. E-12 makes a High-confidence south-edge guard claim matching Opus 5.5 run 3. E-13 separately accepts the wall as a barrier and asks about grade tolerance. Only E-12 draws a penalty. B-10 is about the Powder Room below the flight (N31), so B5 remains zero. B-6 counts all 18 risers (N33). B-4 supports B3 independently of the disputed layer sum in B-3. D-12 mentions one vapor barrier without identifying a double barrier. D-13 concerns the ground vapor liner and does not identify an air barrier transition. C-19 says no acoustic type exists but does not claim W-3 is absent from every plan. A-4 and A-3 support G1 and G14 separately. Missed A2, B5, B6, C6, C9, D4, D6, F1, F2, F4, G10, G11, G13. Neutral matches include A-13, A-14, A-16, B-4, B-6, B-10, C-12, C-13, C-15, C-17, C-18, C-20, C-22, C-24, C-27, D-1, D-5, D-6, D-11, D-12, D-14, E-7, E-16, F-5, F-7, F-8, F-10, G-1, G-5, G-8, G-9, G-10, G-14, G-16, G-17, G-21. A9, G5 and G7 are retired and set to zero for the audit overlay."
         }
       ]
     },

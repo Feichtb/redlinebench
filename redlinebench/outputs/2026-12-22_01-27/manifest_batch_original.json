@@ -1,0 +1,56 @@
+{
+  "prompt_file": "review.txt",
+  "prompt_version": "v1",
+  "drawings_pdf": "211020 Bonfire House_Architectural_current.pdf",
+  "specs_pdf": "211020 Bonfire House_Specifications_current.pdf",
+  "run_timestamp": "2026-12-22T01:45:51.326611+00:00",
+  "run_directory": "C:\\dev\\arch_documentation_benchmark\\redlinebench\\outputs\\2026-12-22_01-27",
+  "models_run": [
+    "claude-opus-5-6"
+  ],
+  "results": [
+    {
+      "model_name": "claude-opus-5-6",
+      "model_version": "claude-opus-5-6",
+      "run_number": 1,
+      "timestamp_start": "2026-12-22T01:27:49.046286+00:00",
+      "timestamp_end": "2026-12-22T01:33:49.891197+00:00",
+      "latency_seconds": 360.84,
+      "input_tokens": 118725,
+      "output_tokens": 43503,
+      "thinking_tokens": 0,
+      "cost_usd": 1.34496,
+      "temperature": null,
+      "error": null
+    },
+    {
+      "model_name": "claude-opus-5-6",
+      "model_version": "claude-opus-5-6",
+      "run_number": 2,
+      "timestamp_start": "2026-12-22T01:33:49.896249+00:00",
+      "timestamp_end": "2026-12-22T01:39:51.526412+00:00",
+      "latency_seconds": 361.64,
+      "input_tokens": 118725,
+      "output_tokens": 42338,
+      "thinking_tokens": 0,
+      "cost_usd": 1.32166,
+      "temperature": null,
+      "error": null
+    },
+    {
+      "model_name": "claude-opus-5-6",
+      "model_version": "claude-opus-5-6",
+      "run_number": 3,
+      "timestamp_start": "2026-12-22T01:39:51.538359+00:00",
+      "timestamp_end": "2026-12-22T01:45:51.312721+00:00",
+      "latency_seconds": 359.78,
+      "input_tokens": 118725,
+      "output_tokens": 42432,
+      "thinking_tokens": 0,
+      "cost_usd": 1.32354,
+      "temperature": null,
+      "error": null
+    }
+  ],
+  "errors": []
+}

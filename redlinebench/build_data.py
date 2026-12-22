@@ -76,6 +76,8 @@ MODEL_DISPLAY_OVERRIDES: dict[str, dict[str, str]] = {
     "claude-fable-5-2":               {"label": "Claude Fable 5.2",  "provider": "Anthropic", "color": "#e8b10a"},
     "claude-fable-5-1":               {"label": "Claude Fable 5.1",  "provider": "Anthropic", "color": "#ff922b"},
     "claude-fable-5":                 {"label": "Claude Fable 5",    "provider": "Anthropic", "color": "#e8590c"},
+    # Raspberry, CIE76 dE 28.7 from Opus 5.5, its closest neighbour.
+    "claude-opus-5-6":                {"label": "Claude Opus 5.6",   "provider": "Anthropic", "color": "#e21c7d"},
     # Deep crimson rather than another orange-red: the Anthropic family is
     # crowded and the obvious #c2410c sat dE 11.7 from Opus 4.5/4.6/Haiku 4.5,
     # which on the top-8 bar chart is two bars nobody can tell apart. This
@@ -180,6 +182,7 @@ RELEASE_DATES: dict[str, tuple[str, str]] = {
     "gemini-4-carbon":               ("2026-11-10", "paid API tier only"),
     "gpt-6.2-astra":                 ("2026-11-17", "API release"),
     "gpt-6.3-astra":                 ("2026-12-11", "API release"),
+    "claude-opus-5-6":               ("2026-12-21", ""),
 }
 
 # Generated once (2026-07-05); must stay constant across regenerations to
